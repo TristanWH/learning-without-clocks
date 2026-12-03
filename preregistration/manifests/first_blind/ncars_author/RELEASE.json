@@ -1,0 +1,37 @@
+{
+  "dataset": "ncars",
+  "tier": "tier1_virgin_blind",
+  "authorization_sha256": "aadbf5f79739f2c7f33b284f16db7a7f689fd42ab39a7e8b0e4de00417d37fcc",
+  "registration_sha256": "b7746f73214127437b2c59626f46caba4c3532d001de4b7d087258c69bd9dccf",
+  "expected_count": 8607,
+  "models": [
+    {
+      "key": "EVENT_SSM_s23",
+      "seed": 23,
+      "sha256": "9bf93b3bdfa6d5dea62b185236d93b2132c608c9b70e4bda232a3c33ff48915a",
+      "asset": "ncars/ncars_author/EVENT_SSM_s23-9bf93b3bdfa6.msgpack"
+    },
+    {
+      "key": "EVENT_SSM_s24",
+      "seed": 24,
+      "sha256": "59db55329c8ffd52ca1c9a3374e66c85ad953e55051ad9776269f415fa1ec07b",
+      "asset": "ncars/ncars_author/EVENT_SSM_s24-59db55329c8f.msgpack"
+    },
+    {
+      "key": "EVENT_SSM_s25",
+      "seed": 25,
+      "sha256": "2a643bb141d2586ac86d84432f31cf8b0c3d3b281e5b957c44c7504f8ff767d4",
+      "asset": "ncars/ncars_author/EVENT_SSM_s25-2a643bb141d2.msgpack"
+    }
+  ],
+  "config": {
+    "stream": "author Event-SSM",
+    "input_sha256": "638693a8b976c721e4d1632f695ea6d601b43862838a749f8d033a6feef74a5e",
+    "native_config_sha256": "feb160aef83fd0d5657562962b431f03457d81a5f5a15fd569a121ad5a2524f9",
+    "runner_sha256": "6ddaa4e20b4c4a4695eb9bdbb9464412bb868a5fbc111e186aaf002b8ca765d8"
+  },
+  "labels_read": false,
+  "comparison": "virgin_blind",
+  "recorded_utc": "2026-12-02T08:44:10.763+00:00",
+  "original_record_sha256": "89c9925a86dd7df0dd65df65cb2d4d3a8aed9117688a131ab8392b8986992375"
+}

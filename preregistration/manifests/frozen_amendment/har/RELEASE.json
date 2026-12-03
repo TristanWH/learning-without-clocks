@@ -1,0 +1,338 @@
+{
+  "dataset": "har",
+  "tier": "tier2_v2_supplement",
+  "authorization_sha256": "aadbf5f79739f2c7f33b284f16db7a7f689fd42ab39a7e8b0e4de00417d37fcc",
+  "registration_sha256": "b7746f73214127437b2c59626f46caba4c3532d001de4b7d087258c69bd9dccf",
+  "expected_count": 2947,
+  "models": [
+    {
+      "key": "HAR27_POSE_TILT_CVAR_YAW_7FOLD_CFE_s23",
+      "fold": 0,
+      "sha256": "5fd48c728a9e94dce84f56e6f0e43538cacf125c42c6c7664e1a8f1e4369abae",
+      "arm": "CFE",
+      "asset": "uci_har/har/HAR27_POSE_TILT_CVAR_YAW_7FOLD_CFE_s23-5fd48c728a9e.pt"
+    },
+    {
+      "key": "HAR27_POSE_TILT_CVAR_YAW_7FOLD_CFE_s23",
+      "fold": 1,
+      "sha256": "c8cec401c064843a1c213e303ff73e3a19ffb18eabb8cb4434f11eec790cdee6",
+      "arm": "CFE",
+      "asset": "uci_har/har/HAR27_POSE_TILT_CVAR_YAW_7FOLD_CFE_s23-c8cec401c064.pt"
+    },
+    {
+      "key": "HAR27_POSE_TILT_CVAR_YAW_7FOLD_CFE_s23",
+      "fold": 2,
+      "sha256": "48b351da6d0db21a9674317b6a47adde778a94e7890816b5a5d403c2f9d15385",
+      "arm": "CFE",
+      "asset": "uci_har/har/HAR27_POSE_TILT_CVAR_YAW_7FOLD_CFE_s23-48b351da6d0d.pt"
+    },
+    {
+      "key": "HAR27_POSE_TILT_CVAR_YAW_7FOLD_CFE_s23",
+      "fold": 3,
+      "sha256": "647bfa6954a4958cd6fadfa9f1d34898add03047f653ef2d3509b91c34a17b09",
+      "arm": "CFE",
+      "asset": "uci_har/har/HAR27_POSE_TILT_CVAR_YAW_7FOLD_CFE_s23-647bfa6954a4.pt"
+    },
+    {
+      "key": "HAR27_POSE_TILT_CVAR_YAW_7FOLD_CFE_s23",
+      "fold": 4,
+      "sha256": "260aa6ed1e6f702efd6d620ee425a67a7bd9a9ab4acd8f5b1159c0356463fe52",
+      "arm": "CFE",
+      "asset": "uci_har/har/HAR27_POSE_TILT_CVAR_YAW_7FOLD_CFE_s23-260aa6ed1e6f.pt"
+    },
+    {
+      "key": "HAR27_POSE_TILT_CVAR_YAW_7FOLD_CFE_s23",
+      "fold": 5,
+      "sha256": "7e932415d312a400736fceb7e800e4ac479537bd5449f8203a77a9e9657edc27",
+      "arm": "CFE",
+      "asset": "uci_har/har/HAR27_POSE_TILT_CVAR_YAW_7FOLD_CFE_s23-7e932415d312.pt"
+    },
+    {
+      "key": "HAR27_POSE_TILT_CVAR_YAW_7FOLD_CFE_s23",
+      "fold": 6,
+      "sha256": "5993762e8f7a532072c58e066629aa544603f2ac544ead94790958c840a65c5e",
+      "arm": "CFE",
+      "asset": "uci_har/har/HAR27_POSE_TILT_CVAR_YAW_7FOLD_CFE_s23-5993762e8f7a.pt"
+    },
+    {
+      "key": "HAR27_POSE_TILT_CVAR_YAW_7FOLD_CFE_s24",
+      "fold": 0,
+      "sha256": "82651aceda838e173d889255a9002958ac4ef075d382ebbdb19679f5de9c5357",
+      "arm": "CFE",
+      "asset": "uci_har/har/HAR27_POSE_TILT_CVAR_YAW_7FOLD_CFE_s24-82651aceda83.pt"
+    },
+    {
+      "key": "HAR27_POSE_TILT_CVAR_YAW_7FOLD_CFE_s24",
+      "fold": 1,
+      "sha256": "75b845fddc8e6d7ea665e57cbbdb8a1d99b054959130e494ed28c2843b42df81",
+      "arm": "CFE",
+      "asset": "uci_har/har/HAR27_POSE_TILT_CVAR_YAW_7FOLD_CFE_s24-75b845fddc8e.pt"
+    },
+    {
+      "key": "HAR27_POSE_TILT_CVAR_YAW_7FOLD_CFE_s24",
+      "fold": 2,
+      "sha256": "1ddd99666dc5f2cbf46f9dc67b4d011f8d002913efb52c57876468ec4002edbd",
+      "arm": "CFE",
+      "asset": "uci_har/har/HAR27_POSE_TILT_CVAR_YAW_7FOLD_CFE_s24-1ddd99666dc5.pt"
+    },
+    {
+      "key": "HAR27_POSE_TILT_CVAR_YAW_7FOLD_CFE_s24",
+      "fold": 3,
+      "sha256": "57132fe1294ee207aef9307dcf44b2db6eca1db423ed39e1bd35a422d737c795",
+      "arm": "CFE",
+      "asset": "uci_har/har/HAR27_POSE_TILT_CVAR_YAW_7FOLD_CFE_s24-57132fe1294e.pt"
+    },
+    {
+      "key": "HAR27_POSE_TILT_CVAR_YAW_7FOLD_CFE_s24",
+      "fold": 4,
+      "sha256": "481e0c56ecd460bd420a458f8f2cb19a5d370e203e475d9cb962c2e448eacbaf",
+      "arm": "CFE",
+      "asset": "uci_har/har/HAR27_POSE_TILT_CVAR_YAW_7FOLD_CFE_s24-481e0c56ecd4.pt"
+    },
+    {
+      "key": "HAR27_POSE_TILT_CVAR_YAW_7FOLD_CFE_s24",
+      "fold": 5,
+      "sha256": "939a46ac99958d17a302d830d7ac5079038ee2365bb1dcac5dd03355fb239a7f",
+      "arm": "CFE",
+      "asset": "uci_har/har/HAR27_POSE_TILT_CVAR_YAW_7FOLD_CFE_s24-939a46ac9995.pt"
+    },
+    {
+      "key": "HAR27_POSE_TILT_CVAR_YAW_7FOLD_CFE_s24",
+      "fold": 6,
+      "sha256": "3fb27bb55736d38fa8f446bbe22b454e907e21c6370bd8eff3cb24bcc005fad6",
+      "arm": "CFE",
+      "asset": "uci_har/har/HAR27_POSE_TILT_CVAR_YAW_7FOLD_CFE_s24-3fb27bb55736.pt"
+    },
+    {
+      "key": "HAR27_POSE_TILT_CVAR_YAW_7FOLD_CFE_s25",
+      "fold": 0,
+      "sha256": "ba39cd0554a9cd28d3b4386c0692772a38f69669659393c8b791af55f880ba3f",
+      "arm": "CFE",
+      "asset": "uci_har/har/HAR27_POSE_TILT_CVAR_YAW_7FOLD_CFE_s25-ba39cd0554a9.pt"
+    },
+    {
+      "key": "HAR27_POSE_TILT_CVAR_YAW_7FOLD_CFE_s25",
+      "fold": 1,
+      "sha256": "253736671a4f90d6b857794303503d62a1eac607df00f1c0872dfb419781706f",
+      "arm": "CFE",
+      "asset": "uci_har/har/HAR27_POSE_TILT_CVAR_YAW_7FOLD_CFE_s25-253736671a4f.pt"
+    },
+    {
+      "key": "HAR27_POSE_TILT_CVAR_YAW_7FOLD_CFE_s25",
+      "fold": 2,
+      "sha256": "48bc18402a8f4169b7ec0dad48f735676a3a774d24ea8f1310792b018d6f4247",
+      "arm": "CFE",
+      "asset": "uci_har/har/HAR27_POSE_TILT_CVAR_YAW_7FOLD_CFE_s25-48bc18402a8f.pt"
+    },
+    {
+      "key": "HAR27_POSE_TILT_CVAR_YAW_7FOLD_CFE_s25",
+      "fold": 3,
+      "sha256": "63aa1342b5945d2becdc1eb47bd0ee31005352c1c30f159ce6eba2773b385c58",
+      "arm": "CFE",
+      "asset": "uci_har/har/HAR27_POSE_TILT_CVAR_YAW_7FOLD_CFE_s25-63aa1342b594.pt"
+    },
+    {
+      "key": "HAR27_POSE_TILT_CVAR_YAW_7FOLD_CFE_s25",
+      "fold": 4,
+      "sha256": "6760c1b4cdd6c4a079050a8c8ed6526316bbb5206af23a0b695efc7c4278b489",
+      "arm": "CFE",
+      "asset": "uci_har/har/HAR27_POSE_TILT_CVAR_YAW_7FOLD_CFE_s25-6760c1b4cdd6.pt"
+    },
+    {
+      "key": "HAR27_POSE_TILT_CVAR_YAW_7FOLD_CFE_s25",
+      "fold": 5,
+      "sha256": "4ebc348346cabda434693e37ae61873746e64b92ae958537c546c5916fa78d92",
+      "arm": "CFE",
+      "asset": "uci_har/har/HAR27_POSE_TILT_CVAR_YAW_7FOLD_CFE_s25-4ebc348346ca.pt"
+    },
+    {
+      "key": "HAR27_POSE_TILT_CVAR_YAW_7FOLD_CFE_s25",
+      "fold": 6,
+      "sha256": "7e5e93038879b1035c0e1e0e5715bed9bad1bfb82b5f05f3a6361725fb7fb9ef",
+      "arm": "CFE",
+      "asset": "uci_har/har/HAR27_POSE_TILT_CVAR_YAW_7FOLD_CFE_s25-7e5e93038879.pt"
+    },
+    {
+      "key": "HAR27_POSE_TILT_CVAR_YAW_7FOLD_ADD_s23",
+      "fold": 0,
+      "sha256": "f901f5835a15c3f07a8b76605a4a560fcc903a1043972445edbe933a9258e72b",
+      "arm": "ADD",
+      "asset": "uci_har/har/HAR27_POSE_TILT_CVAR_YAW_7FOLD_ADD_s23-f901f5835a15.pt"
+    },
+    {
+      "key": "HAR27_POSE_TILT_CVAR_YAW_7FOLD_ADD_s23",
+      "fold": 1,
+      "sha256": "732d71d3d397453ae12f0451c4a0f03d899dede1be00834132cb089436ac6b52",
+      "arm": "ADD",
+      "asset": "uci_har/har/HAR27_POSE_TILT_CVAR_YAW_7FOLD_ADD_s23-732d71d3d397.pt"
+    },
+    {
+      "key": "HAR27_POSE_TILT_CVAR_YAW_7FOLD_ADD_s23",
+      "fold": 2,
+      "sha256": "18eccf63a78f07e6dff9e80512f9be54ba4d2709fd3868244996a6613b6ba8d7",
+      "arm": "ADD",
+      "asset": "uci_har/har/HAR27_POSE_TILT_CVAR_YAW_7FOLD_ADD_s23-18eccf63a78f.pt"
+    },
+    {
+      "key": "HAR27_POSE_TILT_CVAR_YAW_7FOLD_ADD_s23",
+      "fold": 3,
+      "sha256": "1a72759aaa6000ed8e7cae0c4beacbd6ec94f6d89f1afa568017350e7617559c",
+      "arm": "ADD",
+      "asset": "uci_har/har/HAR27_POSE_TILT_CVAR_YAW_7FOLD_ADD_s23-1a72759aaa60.pt"
+    },
+    {
+      "key": "HAR27_POSE_TILT_CVAR_YAW_7FOLD_ADD_s23",
+      "fold": 4,
+      "sha256": "62f077798634bd40ac9b5154077777d67d06a0d8c97caec33808218e8c90af72",
+      "arm": "ADD",
+      "asset": "uci_har/har/HAR27_POSE_TILT_CVAR_YAW_7FOLD_ADD_s23-62f077798634.pt"
+    },
+    {
+      "key": "HAR27_POSE_TILT_CVAR_YAW_7FOLD_ADD_s23",
+      "fold": 5,
+      "sha256": "cbde49d6223b5161fff3c87b694da93ee1c90138605b7184aca3e0c060ca90dd",
+      "arm": "ADD",
+      "asset": "uci_har/har/HAR27_POSE_TILT_CVAR_YAW_7FOLD_ADD_s23-cbde49d6223b.pt"
+    },
+    {
+      "key": "HAR27_POSE_TILT_CVAR_YAW_7FOLD_ADD_s23",
+      "fold": 6,
+      "sha256": "134bf89b7ae64c11422006d8c2eb28e0536c49d3282f3671d005592b121d43ac",
+      "arm": "ADD",
+      "asset": "uci_har/har/HAR27_POSE_TILT_CVAR_YAW_7FOLD_ADD_s23-134bf89b7ae6.pt"
+    },
+    {
+      "key": "HAR27_POSE_TILT_CVAR_YAW_7FOLD_ADD_s24",
+      "fold": 0,
+      "sha256": "beb4ec0519a5315e20d1d71affb0f75e7224b2c3ef0722efae67a9d2751f7bed",
+      "arm": "ADD",
+      "asset": "uci_har/har/HAR27_POSE_TILT_CVAR_YAW_7FOLD_ADD_s24-beb4ec0519a5.pt"
+    },
+    {
+      "key": "HAR27_POSE_TILT_CVAR_YAW_7FOLD_ADD_s24",
+      "fold": 1,
+      "sha256": "c1d2e50ddd64dfb5132276f4b0bd1333112c3f9edb2a663a759b4e80c4626fe5",
+      "arm": "ADD",
+      "asset": "uci_har/har/HAR27_POSE_TILT_CVAR_YAW_7FOLD_ADD_s24-c1d2e50ddd64.pt"
+    },
+    {
+      "key": "HAR27_POSE_TILT_CVAR_YAW_7FOLD_ADD_s24",
+      "fold": 2,
+      "sha256": "a1e2e6e3ab2601ab1713a9aaae1abfcb2afaace37bfa3b09b7f4003da033ffab",
+      "arm": "ADD",
+      "asset": "uci_har/har/HAR27_POSE_TILT_CVAR_YAW_7FOLD_ADD_s24-a1e2e6e3ab26.pt"
+    },
+    {
+      "key": "HAR27_POSE_TILT_CVAR_YAW_7FOLD_ADD_s24",
+      "fold": 3,
+      "sha256": "620b05ec70426969ef9cceaa3a70b74b466e544eadb7fd882007f4f229fe2175",
+      "arm": "ADD",
+      "asset": "uci_har/har/HAR27_POSE_TILT_CVAR_YAW_7FOLD_ADD_s24-620b05ec7042.pt"
+    },
+    {
+      "key": "HAR27_POSE_TILT_CVAR_YAW_7FOLD_ADD_s24",
+      "fold": 4,
+      "sha256": "f33ac74c09d348dfe98eaef372281b6a0310c313d836d75d5a1e2c36ed15b422",
+      "arm": "ADD",
+      "asset": "uci_har/har/HAR27_POSE_TILT_CVAR_YAW_7FOLD_ADD_s24-f33ac74c09d3.pt"
+    },
+    {
+      "key": "HAR27_POSE_TILT_CVAR_YAW_7FOLD_ADD_s24",
+      "fold": 5,
+      "sha256": "2cbb9fd8c17047b091f0bd791c6ea4836a98387cd133c9aad75f771ec63104d6",
+      "arm": "ADD",
+      "asset": "uci_har/har/HAR27_POSE_TILT_CVAR_YAW_7FOLD_ADD_s24-2cbb9fd8c170.pt"
+    },
+    {
+      "key": "HAR27_POSE_TILT_CVAR_YAW_7FOLD_ADD_s24",
+      "fold": 6,
+      "sha256": "da6e90d7370ef04203ba642949f6f032d9f2f21337bdc0b897e1deb7433d6f06",
+      "arm": "ADD",
+      "asset": "uci_har/har/HAR27_POSE_TILT_CVAR_YAW_7FOLD_ADD_s24-da6e90d7370e.pt"
+    },
+    {
+      "key": "HAR27_POSE_TILT_CVAR_YAW_7FOLD_ADD_s25",
+      "fold": 0,
+      "sha256": "ecd8f390520e48a01607c954346d1be07fd43b1b63eaeaa4ce62b33d1a24a4c3",
+      "arm": "ADD",
+      "asset": "uci_har/har/HAR27_POSE_TILT_CVAR_YAW_7FOLD_ADD_s25-ecd8f390520e.pt"
+    },
+    {
+      "key": "HAR27_POSE_TILT_CVAR_YAW_7FOLD_ADD_s25",
+      "fold": 1,
+      "sha256": "f4a31b8b6d78f14946676410a05dc30c01e6ba86d6a4c3de7ee817b7e632194d",
+      "arm": "ADD",
+      "asset": "uci_har/har/HAR27_POSE_TILT_CVAR_YAW_7FOLD_ADD_s25-f4a31b8b6d78.pt"
+    },
+    {
+      "key": "HAR27_POSE_TILT_CVAR_YAW_7FOLD_ADD_s25",
+      "fold": 2,
+      "sha256": "40acc43c0172677a7577fa26f1e51b54224bd422419c31dfb639cc283f48e7ca",
+      "arm": "ADD",
+      "asset": "uci_har/har/HAR27_POSE_TILT_CVAR_YAW_7FOLD_ADD_s25-40acc43c0172.pt"
+    },
+    {
+      "key": "HAR27_POSE_TILT_CVAR_YAW_7FOLD_ADD_s25",
+      "fold": 3,
+      "sha256": "4e5842c35aca2487fb2d4b6299669a3265f4fab5fc8b1bd3cb6da3f607f4e281",
+      "arm": "ADD",
+      "asset": "uci_har/har/HAR27_POSE_TILT_CVAR_YAW_7FOLD_ADD_s25-4e5842c35aca.pt"
+    },
+    {
+      "key": "HAR27_POSE_TILT_CVAR_YAW_7FOLD_ADD_s25",
+      "fold": 4,
+      "sha256": "157a8e7bc24355501703b0c02d4813932403b0cc02e3555056c3fa31dbc315ab",
+      "arm": "ADD",
+      "asset": "uci_har/har/HAR27_POSE_TILT_CVAR_YAW_7FOLD_ADD_s25-157a8e7bc243.pt"
+    },
+    {
+      "key": "HAR27_POSE_TILT_CVAR_YAW_7FOLD_ADD_s25",
+      "fold": 5,
+      "sha256": "f98eaac88689abd305b7aafc7a19a11ae4ea2e313aeb8755f4d8e664fa203f06",
+      "arm": "ADD",
+      "asset": "uci_har/har/HAR27_POSE_TILT_CVAR_YAW_7FOLD_ADD_s25-f98eaac88689.pt"
+    },
+    {
+      "key": "HAR27_POSE_TILT_CVAR_YAW_7FOLD_ADD_s25",
+      "fold": 6,
+      "sha256": "5cc53e12d317b37232bd61aa962c0ca4809c7c3bc323db47f24615fbdbebcbcf",
+      "arm": "ADD",
+      "asset": "uci_har/har/HAR27_POSE_TILT_CVAR_YAW_7FOLD_ADD_s25-5cc53e12d317.pt"
+    }
+  ],
+  "config": {
+    "epochs": "frozen_FINAL",
+    "folds": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "merge": "equal_probability",
+    "runner_sha256": "35e5324a23566a5e039c1ba1f7bed03ec282777c04ca278cb18d248a7d7103ca",
+    "input_sha256": "8bfd09fbbd670823a1a249989f5bab753cb96f8b4126e042ca71d25d1e0742f6",
+    "units": [
+      "g",
+      "g",
+      "g",
+      "rad/s",
+      "rad/s",
+      "rad/s"
+    ],
+    "raw_members": [
+      "total_acc_x_test.txt",
+      "total_acc_y_test.txt",
+      "total_acc_z_test.txt",
+      "body_gyro_x_test.txt",
+      "body_gyro_y_test.txt",
+      "body_gyro_z_test.txt"
+    ]
+  },
+  "labels_read": false,
+  "comparison": "post_exposure_v2_comparison",
+  "recorded_utc": "2026-12-02T08:12:29.992+00:00",
+  "original_record_sha256": "78ac798cfd461f393a2fd4f8b1d64a6fdfb3b1fd586c38a9abed0131179a8b07"
+}

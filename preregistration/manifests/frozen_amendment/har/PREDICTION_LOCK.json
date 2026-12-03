@@ -1,0 +1,41 @@
+{
+  "dataset": "har",
+  "n": 2947,
+  "recorded_utc": "2026-12-02T08:12:59.579+00:00",
+  "release_sha256": "78ac798cfd461f393a2fd4f8b1d64a6fdfb3b1fd586c38a9abed0131179a8b07",
+  "prediction_sha256": "83f595c955c260b6d0ed2adb055a6617780009344fde05c04de51e9f6238efbf",
+  "labels_read": false,
+  "test_accessed": true,
+  "health": {
+    "CFE": {
+      "n": 2947,
+      "median_input": [
+        128.0,
+        0.17114195227622986,
+        0.0
+      ],
+      "activation_zero_fraction": 0.0,
+      "activation_fully_zero_fraction": 0.0,
+      "nan_fraction": 0.0,
+      "mean_confidence": 0.9670291174396564,
+      "prediction_kl": 0.0038083237133170627,
+      "prediction_entropy": 1.7877378790784466
+    },
+    "ADD": {
+      "n": 2947,
+      "median_input": [
+        128.0,
+        0.17114195227622986,
+        0.0
+      ],
+      "activation_zero_fraction": 0.0,
+      "activation_fully_zero_fraction": 0.0,
+      "nan_fraction": 0.0,
+      "mean_confidence": 0.967101195938999,
+      "prediction_kl": 0.00383546974367277,
+      "prediction_entropy": 1.787827335425296
+    }
+  },
+  "original_record_sha256": "404d61b371186b167ead5fd13add22a68ddf8c4e56b6019cae517f95507f742f",
+  "portable_manifest_sha256": "27f6add6771e3b52d8fc530a9bcd8e8bed0a069ce1ef8732b62ce8cad75ab601"
+}

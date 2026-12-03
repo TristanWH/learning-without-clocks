@@ -1,0 +1,45 @@
+{
+  "dataset": "lip",
+  "tier": "tier2_v2_supplement",
+  "authorization_sha256": "aadbf5f79739f2c7f33b284f16db7a7f689fd42ab39a7e8b0e4de00417d37fcc",
+  "registration_sha256": "b7746f73214127437b2c59626f46caba4c3532d001de4b7d087258c69bd9dccf",
+  "expected_count": 4975,
+  "models": [
+    {
+      "key": "MSTP",
+      "fold": 3,
+      "sha256": "c6d94ba50706c37c95a1c3677d6ed17cbb358a520bfd0e72aa6d076aac319153",
+      "asset": "dvs_lip/F3/MSTP-c6d94ba50706.pt"
+    },
+    {
+      "key": "BiErlang_CFE",
+      "fold": 3,
+      "sha256": "c2d4fb114996f47cf327d2554efece91b4dc4d02d86078826a5428322eb6f269",
+      "asset": "dvs_lip/F3/BiErlang_CFE-c2d4fb114996.pt"
+    },
+    {
+      "key": "BiErlang_NS",
+      "fold": 3,
+      "sha256": "f89e39b36f94eda401653bde401b6b3702abf44eac278ecbf1c386119fe1d26b",
+      "asset": "dvs_lip/F3/BiErlang_NS-f89e39b36f94.pt"
+    },
+    {
+      "key": "PhaseReadout",
+      "fold": 3,
+      "sha256": "b34c0b25eeb6fc7014a3c53fa9777723b66794719b66f5fb53848d7eaab4eefa",
+      "asset": "dvs_lip/F3/PhaseReadout-b34c0b25eeb6.pt"
+    }
+  ],
+  "config": {
+    "scope": "500",
+    "fold": 3,
+    "input_sha256": "1e465629c036fc069ba6ea0d343a3c95b0a60c17535be89f2edfbb38ac3dc249",
+    "batch": 16,
+    "allow_tf32": false,
+    "runner_sha256": "27cfe8c8bd6253703311dccc56c4f7f6d6e0df4ad2df50070171d27644f1beb8"
+  },
+  "labels_read": false,
+  "comparison": "post_exposure_v2_comparison",
+  "recorded_utc": "2026-12-02T08:28:50.680+00:00",
+  "original_record_sha256": "372bf0397e2bc3541dca57f5d54a92504b0984d979dde011b1fb472c334ccb39"
+}

@@ -1,0 +1,266 @@
+{
+  "dataset": "shd",
+  "tier": "tier2_v2_supplement",
+  "authorization_sha256": "aadbf5f79739f2c7f33b284f16db7a7f689fd42ab39a7e8b0e4de00417d37fcc",
+  "registration_sha256": "b7746f73214127437b2c59626f46caba4c3532d001de4b7d087258c69bd9dccf",
+  "expected_count": 2264,
+  "models": [
+    {
+      "arm": "CFE",
+      "seed": 23,
+      "fold": 0,
+      "sha256": "bf2a93bed568c6c2e62f89c81e6fc213afc10741081268dbfff5817af335f6ce",
+      "key": "SHD28_ONLINE_STRETCH_SWA_SPEAKER_s23_PACKED",
+      "asset": "shd/shd/SHD28_ONLINE_STRETCH_SWA_SPEAKER_s23_PACKED-bf2a93bed568.pt"
+    },
+    {
+      "arm": "CFE",
+      "seed": 23,
+      "fold": 1,
+      "sha256": "c3b3c29021e84823d5b4ba40c3b3ffa6ba947c1f40ca76308adac6343fcb1d6e",
+      "key": "SHD28_ONLINE_STRETCH_SWA_SPEAKER_s23_PACKED",
+      "asset": "shd/shd/SHD28_ONLINE_STRETCH_SWA_SPEAKER_s23_PACKED-c3b3c29021e8.pt"
+    },
+    {
+      "arm": "CFE",
+      "seed": 23,
+      "fold": 2,
+      "sha256": "3776f9b52ab60a63ecf2e739b97248d626dbccc0656f8fb1686bab65d4dfcdb0",
+      "key": "SHD28_ONLINE_STRETCH_SWA_SPEAKER_s23_PACKED",
+      "asset": "shd/shd/SHD28_ONLINE_STRETCH_SWA_SPEAKER_s23_PACKED-3776f9b52ab6.pt"
+    },
+    {
+      "arm": "CFE",
+      "seed": 23,
+      "fold": 3,
+      "sha256": "58026be8e7b8da549df7e8200e7ee0e59f7675ffbd7cf9f5b2341a65cf12148f",
+      "key": "SHD28_ONLINE_STRETCH_SWA_SPEAKER_s23_PACKED",
+      "asset": "shd/shd/SHD28_ONLINE_STRETCH_SWA_SPEAKER_s23_PACKED-58026be8e7b8.pt"
+    },
+    {
+      "arm": "CFE",
+      "seed": 23,
+      "fold": 4,
+      "sha256": "2edeff8f33b2264c23ca5da310fd6a9062bd8174f15c948963842f310dbe3e6f",
+      "key": "SHD28_ONLINE_STRETCH_SWA_SPEAKER_s23_PACKED",
+      "asset": "shd/shd/SHD28_ONLINE_STRETCH_SWA_SPEAKER_s23_PACKED-2edeff8f33b2.pt"
+    },
+    {
+      "arm": "CFE",
+      "seed": 24,
+      "fold": 0,
+      "sha256": "20957d23ad3cec1b3ae925004f0e259e1f2c19a899cced8611538de28e3c8c21",
+      "key": "SHD28_R2_ONLINE_SPEAKER_CFE_s24",
+      "asset": "shd/shd/SHD28_R2_ONLINE_SPEAKER_CFE_s24-20957d23ad3c.pt"
+    },
+    {
+      "arm": "CFE",
+      "seed": 24,
+      "fold": 1,
+      "sha256": "615d662e846358c840628f25b0d72d6253bc09bc8f5984ba536777832eca9a8e",
+      "key": "SHD28_R2_ONLINE_SPEAKER_CFE_s24",
+      "asset": "shd/shd/SHD28_R2_ONLINE_SPEAKER_CFE_s24-615d662e8463.pt"
+    },
+    {
+      "arm": "CFE",
+      "seed": 24,
+      "fold": 2,
+      "sha256": "31982b6bdc12da03c49c7ac71cf8d84aab7b235b1048063bf4b2e1fd96ae03be",
+      "key": "SHD28_R2_ONLINE_SPEAKER_CFE_s24",
+      "asset": "shd/shd/SHD28_R2_ONLINE_SPEAKER_CFE_s24-31982b6bdc12.pt"
+    },
+    {
+      "arm": "CFE",
+      "seed": 24,
+      "fold": 3,
+      "sha256": "f142fb2bb24fd472022b51f72717879abf082ef82feefa6de2df0957f934eec4",
+      "key": "SHD28_R2_ONLINE_SPEAKER_CFE_s24",
+      "asset": "shd/shd/SHD28_R2_ONLINE_SPEAKER_CFE_s24-f142fb2bb24f.pt"
+    },
+    {
+      "arm": "CFE",
+      "seed": 24,
+      "fold": 4,
+      "sha256": "476fe2d7afbcae2098bf624ec78797069177be4ad48c6694140964ed40ec63fa",
+      "key": "SHD28_R2_ONLINE_SPEAKER_CFE_s24",
+      "asset": "shd/shd/SHD28_R2_ONLINE_SPEAKER_CFE_s24-476fe2d7afbc.pt"
+    },
+    {
+      "arm": "CFE",
+      "seed": 25,
+      "fold": 0,
+      "sha256": "36ae1bb7fd0bd0a28239fd80029df2a3c9572e3afc01029d5fd781cbb42841fb",
+      "key": "SHD28_R2_ONLINE_SPEAKER_CFE_s25",
+      "asset": "shd/shd/SHD28_R2_ONLINE_SPEAKER_CFE_s25-36ae1bb7fd0b.pt"
+    },
+    {
+      "arm": "CFE",
+      "seed": 25,
+      "fold": 1,
+      "sha256": "c334a572ce62a53b7b2bcb4fa6f9a4ab93ccede2ed7a8a12ade7f0dfad3e81f4",
+      "key": "SHD28_R2_ONLINE_SPEAKER_CFE_s25",
+      "asset": "shd/shd/SHD28_R2_ONLINE_SPEAKER_CFE_s25-c334a572ce62.pt"
+    },
+    {
+      "arm": "CFE",
+      "seed": 25,
+      "fold": 2,
+      "sha256": "b43c9e7640b6f4c0fb668ebd75530ff0312cf42f10a452df8dea74f308ae839e",
+      "key": "SHD28_R2_ONLINE_SPEAKER_CFE_s25",
+      "asset": "shd/shd/SHD28_R2_ONLINE_SPEAKER_CFE_s25-b43c9e7640b6.pt"
+    },
+    {
+      "arm": "CFE",
+      "seed": 25,
+      "fold": 3,
+      "sha256": "03819db8bb1bc019cef2d9a7e34d1704abb366054b829a97f2147fa1dad2f3e5",
+      "key": "SHD28_R2_ONLINE_SPEAKER_CFE_s25",
+      "asset": "shd/shd/SHD28_R2_ONLINE_SPEAKER_CFE_s25-03819db8bb1b.pt"
+    },
+    {
+      "arm": "CFE",
+      "seed": 25,
+      "fold": 4,
+      "sha256": "2c54ad52f41158f2d28e3711122328c6f4d84a99356e3c26d39262d5003ed90e",
+      "key": "SHD28_R2_ONLINE_SPEAKER_CFE_s25",
+      "asset": "shd/shd/SHD28_R2_ONLINE_SPEAKER_CFE_s25-2c54ad52f411.pt"
+    },
+    {
+      "arm": "ADD",
+      "seed": 23,
+      "fold": 0,
+      "sha256": "2efceca0a1fb4a4315cd3f5dd5ce1e19bb6a1f783ae40570799f6a25a2a9efeb",
+      "key": "SHD28_R2_ONLINE_SPEAKER_ADD_s23",
+      "asset": "shd/shd/SHD28_R2_ONLINE_SPEAKER_ADD_s23-2efceca0a1fb.pt"
+    },
+    {
+      "arm": "ADD",
+      "seed": 23,
+      "fold": 1,
+      "sha256": "0fa55fdb82c85e42eb00806c1fec247dcbd128a9b685208c2d78bf182ac17890",
+      "key": "SHD28_R2_ONLINE_SPEAKER_ADD_s23",
+      "asset": "shd/shd/SHD28_R2_ONLINE_SPEAKER_ADD_s23-0fa55fdb82c8.pt"
+    },
+    {
+      "arm": "ADD",
+      "seed": 23,
+      "fold": 2,
+      "sha256": "0ff516242e6c5eb5b9b439bbf60e7df2342cf1b22c9aeeeae8854082839ff80a",
+      "key": "SHD28_R2_ONLINE_SPEAKER_ADD_s23",
+      "asset": "shd/shd/SHD28_R2_ONLINE_SPEAKER_ADD_s23-0ff516242e6c.pt"
+    },
+    {
+      "arm": "ADD",
+      "seed": 23,
+      "fold": 3,
+      "sha256": "f75020ca67a77bbc511f42be3b646e8d7f4998eab16a79b33d6387452b9b985f",
+      "key": "SHD28_R2_ONLINE_SPEAKER_ADD_s23",
+      "asset": "shd/shd/SHD28_R2_ONLINE_SPEAKER_ADD_s23-f75020ca67a7.pt"
+    },
+    {
+      "arm": "ADD",
+      "seed": 23,
+      "fold": 4,
+      "sha256": "05e2adf48c47ecc36273f5d750dbec4f21678fb0a4cf8c0ae7167930ef78453c",
+      "key": "SHD28_R2_ONLINE_SPEAKER_ADD_s23",
+      "asset": "shd/shd/SHD28_R2_ONLINE_SPEAKER_ADD_s23-05e2adf48c47.pt"
+    },
+    {
+      "arm": "ADD",
+      "seed": 24,
+      "fold": 0,
+      "sha256": "3938ef5cc385e647c7e2da4d43382ee56c10efccb83a1a6ad316b8eda3caa106",
+      "key": "SHD28_R2_ONLINE_SPEAKER_ADD_s24",
+      "asset": "shd/shd/SHD28_R2_ONLINE_SPEAKER_ADD_s24-3938ef5cc385.pt"
+    },
+    {
+      "arm": "ADD",
+      "seed": 24,
+      "fold": 1,
+      "sha256": "f0919765e1c7ccddacb52f8b4859b990a952494da882222a99fcf07ba8fd3373",
+      "key": "SHD28_R2_ONLINE_SPEAKER_ADD_s24",
+      "asset": "shd/shd/SHD28_R2_ONLINE_SPEAKER_ADD_s24-f0919765e1c7.pt"
+    },
+    {
+      "arm": "ADD",
+      "seed": 24,
+      "fold": 2,
+      "sha256": "13fe76fbf34ddcb28ee30d1fda9054cca79ac5cc65b73ff87147bd5b80256bd9",
+      "key": "SHD28_R2_ONLINE_SPEAKER_ADD_s24",
+      "asset": "shd/shd/SHD28_R2_ONLINE_SPEAKER_ADD_s24-13fe76fbf34d.pt"
+    },
+    {
+      "arm": "ADD",
+      "seed": 24,
+      "fold": 3,
+      "sha256": "81fec41a62849cbce79fd099cc722ab354417f8734f879bc99215dc8af7bcdf7",
+      "key": "SHD28_R2_ONLINE_SPEAKER_ADD_s24",
+      "asset": "shd/shd/SHD28_R2_ONLINE_SPEAKER_ADD_s24-81fec41a6284.pt"
+    },
+    {
+      "arm": "ADD",
+      "seed": 24,
+      "fold": 4,
+      "sha256": "11644d5eb4a3067755878e41c72daedf7e6061401a62aae37cba4ebc3b29498c",
+      "key": "SHD28_R2_ONLINE_SPEAKER_ADD_s24",
+      "asset": "shd/shd/SHD28_R2_ONLINE_SPEAKER_ADD_s24-11644d5eb4a3.pt"
+    },
+    {
+      "arm": "ADD",
+      "seed": 25,
+      "fold": 0,
+      "sha256": "7483734c3e398418731091be524976da1db1bc77978f0ffd63d2814e7f6e1ae0",
+      "key": "SHD28_R2_ONLINE_SPEAKER_ADD_s25",
+      "asset": "shd/shd/SHD28_R2_ONLINE_SPEAKER_ADD_s25-7483734c3e39.pt"
+    },
+    {
+      "arm": "ADD",
+      "seed": 25,
+      "fold": 1,
+      "sha256": "265a9ebf93807467b9082817899d4ee2b3b0b55e78635d1d28e39de37dc6b33e",
+      "key": "SHD28_R2_ONLINE_SPEAKER_ADD_s25",
+      "asset": "shd/shd/SHD28_R2_ONLINE_SPEAKER_ADD_s25-265a9ebf9380.pt"
+    },
+    {
+      "arm": "ADD",
+      "seed": 25,
+      "fold": 2,
+      "sha256": "131a3f6fc9d1bb275c2105d5f589168847ff56ac0801ea652299c06260b3dfe7",
+      "key": "SHD28_R2_ONLINE_SPEAKER_ADD_s25",
+      "asset": "shd/shd/SHD28_R2_ONLINE_SPEAKER_ADD_s25-131a3f6fc9d1.pt"
+    },
+    {
+      "arm": "ADD",
+      "seed": 25,
+      "fold": 3,
+      "sha256": "eccb234513c29be6316346721beb0a67a6802fcf99047b6627a277a7f889fe63",
+      "key": "SHD28_R2_ONLINE_SPEAKER_ADD_s25",
+      "asset": "shd/shd/SHD28_R2_ONLINE_SPEAKER_ADD_s25-eccb234513c2.pt"
+    },
+    {
+      "arm": "ADD",
+      "seed": 25,
+      "fold": 4,
+      "sha256": "cde96d7fb562a2cfafca55d8537766c9f4d1edeccc013fe49debec0042a693c0",
+      "key": "SHD28_R2_ONLINE_SPEAKER_ADD_s25",
+      "asset": "shd/shd/SHD28_R2_ONLINE_SPEAKER_ADD_s25-cde96d7fb562.pt"
+    }
+  ],
+  "config": {
+    "cutoffs_us": [
+      150000,
+      250000,
+      500000,
+      1000000,
+      null
+    ],
+    "precision": "BF16, TF32 disabled",
+    "input_sha256": "75a04fead6bc8b2860529476866ddb75cbf10704878d72d7b3aabe9073210797",
+    "entry_sha256": "8f924bbc30066f988d2c820a21cf396b12c9aea2de53d283d2a03844856d9152",
+    "mode": "single physical view"
+  },
+  "labels_read": false,
+  "comparison": "post_exposure_v2_comparison",
+  "recorded_utc": "2026-12-02T08:17:16.141+00:00",
+  "original_record_sha256": "4f0c78b7b19f51c5b522ad25d01a6ff8b308a14c8b87823a6496111d3ff57717"
+}

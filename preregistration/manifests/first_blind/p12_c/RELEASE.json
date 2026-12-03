@@ -1,0 +1,114 @@
+{
+  "dataset": "p12_c",
+  "tier": "tier1_virgin_blind",
+  "authorization_sha256": "aadbf5f79739f2c7f33b284f16db7a7f689fd42ab39a7e8b0e4de00417d37fcc",
+  "registration_sha256": "b7746f73214127437b2c59626f46caba4c3532d001de4b7d087258c69bd9dccf",
+  "expected_count": 4000,
+  "models": [
+    {
+      "key": "ADD_SWA",
+      "sha256": "fb8e60e05a5b3b142ab96057c99d55b820c2b10044c44a14199931ac6783578d",
+      "asset": "physionet2012/p12_c/ADD_SWA-fb8e60e05a5b.pt"
+    },
+    {
+      "key": "ADD_s23",
+      "sha256": "ce5866dbc33bd076e915b1fbaabb7d6ca6faf41a333ca95b23c020198f5648e4",
+      "asset": "physionet2012/p12_c/ADD_s23-ce5866dbc33b.pt"
+    },
+    {
+      "key": "ADD_s24",
+      "sha256": "e815cee02cf4b60365a2fb8eddff9f9c2dff39bded6617de7675a54ca2f803ab",
+      "asset": "physionet2012/p12_c/ADD_s24-e815cee02cf4.pt"
+    },
+    {
+      "key": "ADD_s25",
+      "sha256": "682337b47a5d10c011db3894cfc499e24b969535804c512b8721d18ac3f82c79",
+      "asset": "physionet2012/p12_c/ADD_s25-682337b47a5d.pt"
+    },
+    {
+      "key": "CFE_s23",
+      "sha256": "4075e347464fdde0e0a56039df9140ef1808d5092de034800a0a3065386ea29d",
+      "asset": "physionet2012/p12_c/CFE_s23-4075e347464f.pt"
+    },
+    {
+      "key": "CFE_s24",
+      "sha256": "8733184c575b391867a206bedfaad68d8c604bc4a5642d26204372cb08d12158",
+      "asset": "physionet2012/p12_c/CFE_s24-8733184c575b.pt"
+    },
+    {
+      "key": "CFE_s25",
+      "sha256": "ef0db2df30743e41e14f5340e1e5e0064fad77be39f31e5c1550f20db709ca3a",
+      "asset": "physionet2012/p12_c/CFE_s25-ef0db2df3074.pt"
+    },
+    {
+      "key": "GATED_s23",
+      "sha256": "95aaff1bf45e6b18e56b6cd10109f0a48cdd6167ceb05a099022a54464283c5f",
+      "asset": "physionet2012/p12_c/GATED_s23-95aaff1bf45e.pt"
+    },
+    {
+      "key": "GATED_s24",
+      "sha256": "e9977d8d32e609994ea943afa1ba607de713d046c29c0bb9e243088b893ef585",
+      "asset": "physionet2012/p12_c/GATED_s24-e9977d8d32e6.pt"
+    },
+    {
+      "key": "GATED_s25",
+      "sha256": "b0c41a032dc216cdf60b11925ca45ff836b9b9cce83b05acf3e2246e21314262",
+      "asset": "physionet2012/p12_c/GATED_s25-b0c41a032dc2.pt"
+    },
+    {
+      "key": "GRU_s23",
+      "sha256": "307532ceda9bd214582eae2979a6068e53399c01c049f9dd82cc14dba44399d6",
+      "asset": "physionet2012/p12_c/GRU_s23-307532ceda9b.pt"
+    },
+    {
+      "key": "GRU_s24",
+      "sha256": "071a3ed0c3395901180c2f1bc07a6a7540f47f24132fb2682e131b2b91c82380",
+      "asset": "physionet2012/p12_c/GRU_s24-071a3ed0c339.pt"
+    },
+    {
+      "key": "GRU_s25",
+      "sha256": "e1c8576712daea5e0518a393c39db8db9b3526a0dc38a3059d5788722766f7f1",
+      "asset": "physionet2012/p12_c/GRU_s25-e1c8576712da.pt"
+    },
+    {
+      "key": "DECAY_GRU_s23",
+      "sha256": "eb24e1d73f69d456805d9f0bfab0c09c6d65cbe0567e2140d2c38705fab74e1a",
+      "asset": "physionet2012/p12_c/DECAY_GRU_s23-eb24e1d73f69.pt"
+    },
+    {
+      "key": "DECAY_GRU_s24",
+      "sha256": "3a52560aadefea41ba8b28cbc7bec1c773905e5a1ee707ad0c433c1c46f2a133",
+      "asset": "physionet2012/p12_c/DECAY_GRU_s24-3a52560aadef.pt"
+    },
+    {
+      "key": "DECAY_GRU_s25",
+      "sha256": "5864b955f1201bd2fcb74cc732508f478d57b19e9ed3045cacec40c07cc8766b",
+      "asset": "physionet2012/p12_c/DECAY_GRU_s25-5864b955f120.pt"
+    },
+    {
+      "key": "CFE_EXACT",
+      "sha256": "8c4da6b226a496e3518928751d2309e99e5104a96ba175e756767fc8a0af6296",
+      "asset": "physionet2012/p12_c/CFE_EXACT-8c4da6b226a4.pt"
+    },
+    {
+      "key": "ADD_EXACT",
+      "sha256": "b3be7c5fbaf7cbe1f2da6ddac10b7958a112007864b15d80aac0dfdbe04d2211",
+      "asset": "physionet2012/p12_c/ADD_EXACT-b3be7c5fbaf7.pt"
+    },
+    {
+      "key": "CFE_GL20",
+      "sha256": "6923554910a4c8780831015d26b8b221ae9ae3dcb4d5d86970f4d65cabeee93f",
+      "asset": "physionet2012/p12_c/CFE_GL20-6923554910a4.pt"
+    }
+  ],
+  "config": {
+    "cohort": "set-c",
+    "approved_guard_sha256": "415d1fac98f99ff0c4e25080cabe3bc8b0a4b28e12e195b5e601b9e655747c48",
+    "input_format": "Time,Parameter,Value",
+    "runner_sha256": "d3e68238feabab1240ff305e3a54729e5b8592b402003759300ec4940c785521"
+  },
+  "labels_read": false,
+  "comparison": "virgin_blind",
+  "recorded_utc": "2026-12-02T08:20:45.038+00:00",
+  "original_record_sha256": "3a7f48438f2e59e164a1bbfe09746ef4c2093d00bb0c70c69f801f41e6818819"
+}

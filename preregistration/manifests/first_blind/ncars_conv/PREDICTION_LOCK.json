@@ -1,0 +1,55 @@
+{
+  "dataset": "ncars",
+  "n": 8607,
+  "recorded_utc": "2026-12-02T08:38:10.911+00:00",
+  "release_sha256": "27ea5fc0f4e5e829cd2aed4fa5784e7294bdc5e42cc64e986dad2ee6a7a4a300",
+  "prediction_sha256": "fef6bd70ae9151fb054f89de1ac3f27a3a307a6e270614874d769666100d7886",
+  "labels_read": false,
+  "test_accessed": true,
+  "health": {
+    "model_guard": {
+      "n": 8607,
+      "median_input": [
+        2545.0,
+        36.285714285714285,
+        99919.0
+      ],
+      "activation_zero_fraction": 0.6523917660030185,
+      "activation_fully_zero_fraction": 0.0,
+      "nan_fraction": 0.0,
+      "mean_confidence": 0.9225732204569775,
+      "prediction_kl": 0.00019008205454078096,
+      "prediction_entropy": 0.6931428653621087
+    },
+    "perturbation_flips": {
+      "tie": 0,
+      "packet": 0,
+      "jitter": 4
+    },
+    "split_kernel": {
+      "skip_n": 8353,
+      "skip_rate": 0.9704891367491577,
+      "flips": 0,
+      "gated": {
+        "mean": 1.8662585711630069,
+        "quantiles_ms": [
+          1.594954,
+          2.0526307999999998,
+          3.1341457999999998
+        ]
+      },
+      "always": {
+        "mean": 5.619188050191704,
+        "quantiles_ms": [
+          4.601712,
+          7.302239600000001,
+          11.157775899999999
+        ]
+      },
+      "speedup": 3.0109375715766777,
+      "scope": "D28 bounded ADD+ CFE, CPU batch 1"
+    }
+  },
+  "original_record_sha256": "bf52d11ffe31c38126239146262f12dfde67d0ed45fec13d76d88e49dc0c7df4",
+  "portable_manifest_sha256": "dab5fa94f5b97f67250211f1aa40be09dd45a441bdd43ba4629c533495c522ef"
+}

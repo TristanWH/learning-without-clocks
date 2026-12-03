@@ -1,0 +1,138 @@
+{
+  "dataset": "sc",
+  "tier": "tier1_virgin_blind",
+  "authorization_sha256": "aadbf5f79739f2c7f33b284f16db7a7f689fd42ab39a7e8b0e4de00417d37fcc",
+  "registration_sha256": "b7746f73214127437b2c59626f46caba4c3532d001de4b7d087258c69bd9dccf",
+  "expected_count": 11005,
+  "models": [
+    {
+      "key": "SC29_CFE_s23",
+      "seed": 23,
+      "arm": "CFE",
+      "sha256": "2605073d571652fcecd677ad9dc9e3fe1398ab666ad882e796b26117c3c768a6",
+      "fit_lock_sha256": "e400bd0cf8b8dac6fa1cedd9f2c2319ac9a280769c0337f00aa5cd664a660a4d",
+      "asset": "speech_commands_v2/sc_matched_final/SC29_CFE_s23-2605073d5716.pt"
+    },
+    {
+      "key": "SC29_CFE_s24",
+      "seed": 24,
+      "arm": "CFE",
+      "sha256": "2f45a314586e7eea450c9a8b9b621d74fd9104a5d4daf18a96926d6c16a784a9",
+      "fit_lock_sha256": "31f593f23badc412eec29e358cf80ddf622cd141e3738a5f5a0119921f0e133a",
+      "asset": "speech_commands_v2/sc_matched_final/SC29_CFE_s24-2f45a314586e.pt"
+    },
+    {
+      "key": "SC29_CFE_s25",
+      "seed": 25,
+      "arm": "CFE",
+      "sha256": "e85034cf7166f308aa3e473cef6270e72e5e187d1d5acc52c18c43e55633adf4",
+      "fit_lock_sha256": "a0f638c7e4183a27ee45858eeabbdf80e7908970de50a555dc0b4d63832c9352",
+      "asset": "speech_commands_v2/sc_matched_final/SC29_CFE_s25-e85034cf7166.pt"
+    },
+    {
+      "key": "SC29_ADD_s23",
+      "seed": 23,
+      "arm": "ADD",
+      "sha256": "cb8dfb1064f0cc627e5f24a2a9f70ef6d305362c277d5fabc8ca9ea36daf1e22",
+      "fit_lock_sha256": "db8d6c88c516a51401db7939ad7580fc6238b58dd35dbfa7c97edc441f3ba597",
+      "asset": "speech_commands_v2/sc_matched_final/SC29_ADD_s23-cb8dfb1064f0.pt"
+    },
+    {
+      "key": "SC29_ADD_s24",
+      "seed": 24,
+      "arm": "ADD",
+      "sha256": "5298507b31605cc5e68eba2267a2d4988e9a431cad39b4e54120dcfce2b122ba",
+      "fit_lock_sha256": "485fc4e817089feb9d7387b2e177b62daeac61c62a7a85f3fa24fb4e19fad72b",
+      "asset": "speech_commands_v2/sc_matched_final/SC29_ADD_s24-5298507b3160.pt"
+    },
+    {
+      "key": "SC29_ADD_s25",
+      "seed": 25,
+      "arm": "ADD",
+      "sha256": "3d0d1b53e01331364ac6328addeea6e6f8bb105bf74ca759bda6b48b7b046e29",
+      "fit_lock_sha256": "b066dfb6c58a0094d2fc2bff2665f1b2c664a6e965cac112367ad2a5817b1deb",
+      "asset": "speech_commands_v2/sc_matched_final/SC29_ADD_s25-3d0d1b53e013.pt"
+    },
+    {
+      "key": "SC30_CLEAN_DSCNN_SWA_MATCHED_s23",
+      "seed": 23,
+      "arm": "DSCNN",
+      "sha256": "539b097aace7497704830d7ef62df9154d19a7ad35522300737bc2805b58aed8",
+      "fit_lock_sha256": "57807b8d68cefaa0ffd242348b9c33a9da577e638ba845d42063a26d71d88444",
+      "asset": "speech_commands_v2/sc_matched_final/SC30_CLEAN_DSCNN_SWA_MATCHED_s23-539b097aace7.pt"
+    },
+    {
+      "key": "SC30_CLEAN_DSCNN_SWA_MATCHED_s24",
+      "seed": 24,
+      "arm": "DSCNN",
+      "sha256": "2fe45e5c6b551657baba70918fd07b5de9e1e735dbc4c1ba93b647f50c0d3158",
+      "fit_lock_sha256": "56b029797333da1c4c662dcfa4f7061ccf31049c662092b5286b740453b40abd",
+      "asset": "speech_commands_v2/sc_matched_final/SC30_CLEAN_DSCNN_SWA_MATCHED_s24-2fe45e5c6b55.pt"
+    },
+    {
+      "key": "SC30_CLEAN_DSCNN_SWA_MATCHED_s25",
+      "seed": 25,
+      "arm": "DSCNN",
+      "sha256": "9dc784d49cc054b24c7e2d724291241a486079542eda3b847f5cbf18ae4d4024",
+      "fit_lock_sha256": "c6436f6c128035ab86d46c612b5b294ebbc20dcb80149cf90ae47b40b6627f37",
+      "asset": "speech_commands_v2/sc_matched_final/SC30_CLEAN_DSCNN_SWA_MATCHED_s25-9dc784d49cc0.pt"
+    }
+  ],
+  "config": {
+    "dev_lock_sha256": "8d943d12264d938b5e1079668e0af40ef357d94d3582140b96709b6e86e2839b",
+    "rates": [
+      "8000",
+      "12000",
+      "16000",
+      "24000",
+      "44100",
+      "8k_back16"
+    ],
+    "batch": 64,
+    "classes": [
+      "backward",
+      "bed",
+      "bird",
+      "cat",
+      "dog",
+      "down",
+      "eight",
+      "five",
+      "follow",
+      "forward",
+      "four",
+      "go",
+      "happy",
+      "house",
+      "learn",
+      "left",
+      "marvin",
+      "nine",
+      "no",
+      "off",
+      "on",
+      "one",
+      "right",
+      "seven",
+      "sheila",
+      "six",
+      "stop",
+      "three",
+      "tree",
+      "two",
+      "up",
+      "visual",
+      "wow",
+      "yes",
+      "zero"
+    ],
+    "first_release_sha256": "2148e32605b7bda3a7b4c52a10f3f092781d17a525ddb74123f6664fea980887",
+    "guard_zero_row_limit": 0.02,
+    "revised_entry_sha256": "57644eefe4622869c63e6ec69b5a9a7f3a407ed53cc9620b13c1dded65332b55",
+    "authorization": "internal reference omitted"
+  },
+  "labels_read": false,
+  "comparison": "virgin_blind",
+  "recorded_utc": "2026-12-02T09:16:55.040+00:00",
+  "original_record_sha256": "a090962551f93fa8ebab00f13d4a77b8a70bd649a2889f0ed120c901ebbff4fb"
+}

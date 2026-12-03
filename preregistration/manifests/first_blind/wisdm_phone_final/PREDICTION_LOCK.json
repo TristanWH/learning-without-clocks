@@ -1,0 +1,19 @@
+{
+  "dataset": "wisdm",
+  "n": 8842,
+  "recorded_utc": "2026-12-02T10:42:28.062+00:00",
+  "release_sha256": "bcba07daa18f5bfbdb41bb2dac5bb003f731e3161eed931f0e0e9771259e85f9",
+  "prediction_sha256": "bc4fe94d54f2b06633f94ede409012a9c8f6e1d5fc6279d9ad6d59d3598d9195",
+  "labels_read": false,
+  "test_accessed": true,
+  "health": {
+    "finite": true,
+    "unique_ids": true,
+    "sensor_only": true,
+    "classes": 18,
+    "methods": 3,
+    "backend": "cpu"
+  },
+  "original_record_sha256": "37c47fa0cd15ec9cf07300f9f2b063137e273bcd29a9e6a0db8e69db5f5d3bad",
+  "portable_manifest_sha256": "ab7d3924ff30cb3463d6da072651db575181cf1aa210279eee501bde0e6e77ae"
+}

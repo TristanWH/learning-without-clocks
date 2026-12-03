@@ -1,0 +1,64 @@
+{
+  "source_privacy_hits": 0,
+  "binary_or_oversize_hits": 0,
+  "tests": "11 passed in 10.04s",
+  "theory": {
+    "CFELayer": {
+      "packet_max_abs": 0.0,
+      "tie_max_abs": 0.0,
+      "query_max_abs": 0.0
+    },
+    "TMk": {
+      "packet_max_abs": 0.0,
+      "tie_max_abs": 0.0,
+      "query_max_abs": 0.0
+    },
+    "AdditiveNS": {
+      "packet_max_abs": 0.0,
+      "tie_max_abs": 0.0,
+      "query_max_abs": 0.0
+    },
+    "RobustStacking": {
+      "tie_max_abs": 0.0
+    },
+    "closed_drift_max_abs": 1.1102230246251565e-16,
+    "crossing_ratio": 2.000206269872459,
+    "additive_fiber_error": 4.585973723508303e-16,
+    "cfe_separation": 0.010328348157029349,
+    "interpolation_order": 1.9979465893215047,
+    "tpp_integral_max_abs": 1.1102230246251565e-16
+  },
+  "interval_check": "Verified 112 released paired intervals.",
+  "split_gating": {
+    "panel": "synthetic certificate demo",
+    "n": 200,
+    "skips": 130,
+    "flips": 0,
+    "always_ms": {
+      "mean": 0.0047925,
+      "p50": 0.0043,
+      "p80": 0.0045,
+      "p95": 0.0047
+    },
+    "gated_ms": {
+      "mean": 0.016832000000000003,
+      "p50": 0.0156,
+      "p80": 0.016999999999999998,
+      "p95": 0.02012499999999999
+    },
+    "total_speedup": 0.2847255228136882
+  },
+  "native_kernels_compiled": 5,
+  "asset_mount_smoke": {
+    "checked": 2,
+    "failed": []
+  },
+  "mounted_weight_files": 246,
+  "missing_expected_assets": 0,
+  "datasets_without_bundle": [
+    "bts3",
+    "biotac",
+    "neutouch"
+  ],
+  "github_push_executed": false
+}

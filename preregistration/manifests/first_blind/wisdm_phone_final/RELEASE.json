@@ -1,0 +1,75 @@
+{
+  "dataset": "wisdm",
+  "tier": "tier1_virgin_blind",
+  "authorization_sha256": "aadbf5f79739f2c7f33b284f16db7a7f689fd42ab39a7e8b0e4de00417d37fcc",
+  "registration_sha256": "b7746f73214127437b2c59626f46caba4c3532d001de4b7d087258c69bd9dccf",
+  "expected_count": 8842,
+  "models": [
+    {
+      "key": "ClockFree_Rocket",
+      "sha256": "c9bd40f76225131ad6d9e4d74e714c5882a883cd834d5151a1b91d7e7a88a707",
+      "asset": "wisdm/wisdm_phone_final/ClockFree_Rocket-c9bd40f76225.pt"
+    },
+    {
+      "key": "MultiRocket_CPU_Reconstruction",
+      "sha256": "1a9c67551ea2c863a23ee8a7239bd7c3cd2dcc7890ccdacfabc5bfa92acb7202",
+      "asset": "wisdm/wisdm_phone_final/MultiRocket_CPU_Reconstruction-1a9c67551ea2.npz"
+    },
+    {
+      "key": "fit_replay_parity",
+      "sha256": "25baf87ae806e650fb33ef1d7e3b01b48e412dccd1121dccad77e4eb27504cde",
+      "asset": "wisdm/wisdm_phone_final/fit_replay_parity-25baf87ae806.json"
+    },
+    {
+      "key": "fusion_lock",
+      "sha256": "46d0d5db3bbc0f875e86ba382607f6073b2f9a65373bc17205a02e2d0757bcca",
+      "asset": "wisdm/wisdm_phone_final/fusion_lock-46d0d5db3bbc.json"
+    }
+  ],
+  "config": {
+    "panel": "phone",
+    "authorization": "internal reference omitted",
+    "input_sha256": "89993903541930a47efacf86cdb8b6097d10149a1731550ff93ed87b3bd0c81e",
+    "input_columns": [
+      "anonymous_window_id",
+      "sensor_bounds",
+      "relative_time_ns",
+      "xyz"
+    ],
+    "window_seconds": 5,
+    "label_map_read": false,
+    "entry_sha256": "2956965b0d7f98afcf768cacaa2d248ef3294cc9d4ae585fb58ef3d681185b4a",
+    "backend": "cpu",
+    "archived_estimator_rebuilt": true,
+    "dev_parity": {
+      "flips": 192,
+      "max_abs": 0.33070638192197543,
+      "lsqr_iterations": [
+        289,
+        292,
+        295,
+        352,
+        339,
+        348,
+        341,
+        350,
+        348,
+        355,
+        351,
+        351,
+        304,
+        309,
+        316,
+        351,
+        335,
+        327
+      ],
+      "archive_dev_sha256": "51e64721d9ec24288f6d80e10ad9ef707e293381830f58c2af50bf3ed0ecfcaf",
+      "n": 9873
+    }
+  },
+  "labels_read": false,
+  "comparison": "virgin_blind",
+  "recorded_utc": "2026-12-02T10:40:50.479+00:00",
+  "original_record_sha256": "bcba07daa18f5bfbdb41bb2dac5bb003f731e3161eed931f0e0e9771259e85f9"
+}

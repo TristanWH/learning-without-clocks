@@ -1,0 +1,25 @@
+{
+  "dataset": "ncars",
+  "n": 8607,
+  "recorded_utc": "2026-12-02T08:45:46.539+00:00",
+  "release_sha256": "89c9925a86dd7df0dd65df65cb2d4d3a8aed9117688a131ab8392b8986992375",
+  "prediction_sha256": "41662b0ad523bd028821d3a9fcbe9b1828b3bde986aac150557520313c796f52",
+  "labels_read": false,
+  "test_accessed": true,
+  "health": {
+    "n": 8607,
+    "median_input": [
+      2545.0,
+      36.285714285714285,
+      99919.0
+    ],
+    "activation_zero_fraction": 0.0,
+    "activation_fully_zero_fraction": 0.0,
+    "nan_fraction": 0.0,
+    "mean_confidence": 0.9803015338054611,
+    "prediction_kl": 0.0011956692557680375,
+    "prediction_entropy": 0.6928347170402634
+  },
+  "original_record_sha256": "a9f92572cf503259371ae1945143cc6cca53e04ff4e9ca32375f5f6a43f7404b",
+  "portable_manifest_sha256": "a122ad8f32cdff9a1c67609c5130ca5afb649e36096a52ee002747eab4b5763b"
+}

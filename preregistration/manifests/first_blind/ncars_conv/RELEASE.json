@@ -1,0 +1,132 @@
+{
+  "dataset": "ncars",
+  "tier": "tier1_virgin_blind",
+  "authorization_sha256": "aadbf5f79739f2c7f33b284f16db7a7f689fd42ab39a7e8b0e4de00417d37fcc",
+  "registration_sha256": "b7746f73214127437b2c59626f46caba4c3532d001de4b7d087258c69bd9dccf",
+  "expected_count": 8607,
+  "models": [
+    {
+      "key": "D29_ADD_s23",
+      "sha256": "ccf9e8d06a1cf3f63a524a4e74ea269d6f583b5b18b93cc38e057680f0ad5a02",
+      "kernel": "ADD",
+      "centered": true,
+      "asset": "ncars/ncars_conv/ADD_s23-ccf9e8d06a1c.pt"
+    },
+    {
+      "key": "D29_ADD_s24",
+      "sha256": "690e4c45e3a8538cc103ba4d84d068316a713f28eee3d34f0ab4a67b978a6f3a",
+      "kernel": "ADD",
+      "centered": true,
+      "asset": "ncars/ncars_conv/ADD_s24-690e4c45e3a8.pt"
+    },
+    {
+      "key": "D29_ADD_s25",
+      "sha256": "ad048297eb63e2d4a29cd958d2c5eb5d90b0997c6c9893404710813ef1013384",
+      "kernel": "ADD",
+      "centered": true,
+      "asset": "ncars/ncars_conv/ADD_s25-ad048297eb63.pt"
+    },
+    {
+      "key": "GATE_ADD",
+      "sha256": "fdc3a652c3970a1dba850711fc16f354401ca3ea851bfb887e2dd0448c70c8fe",
+      "kernel": "ADD",
+      "centered": false,
+      "asset": "ncars/ncars_conv/GATE_ADD-fdc3a652c397.pt"
+    },
+    {
+      "key": "D29_CFE_s23",
+      "sha256": "50b7395c44a35b53636535d033a56eb65e52b0da4f88d105a4f1818c02debbd3",
+      "kernel": "CFE",
+      "centered": true,
+      "asset": "ncars/ncars_conv/CFE_s23-50b7395c44a3.pt"
+    },
+    {
+      "key": "D29_CFE_s24",
+      "sha256": "2855bcc5fb655077381aa203227ec8d5ddae0b49007d0833de01bb1b61128e4d",
+      "kernel": "CFE",
+      "centered": true,
+      "asset": "ncars/ncars_conv/CFE_s24-2855bcc5fb65.pt"
+    },
+    {
+      "key": "D29_CFE_s25",
+      "sha256": "e48fa8e95f2c9f7e985302e99dc7d48ffe0cc1af99326d54d7c369f0b6fc54de",
+      "kernel": "CFE",
+      "centered": true,
+      "asset": "ncars/ncars_conv/CFE_s25-e48fa8e95f2c.pt"
+    },
+    {
+      "key": "GATE_CFE",
+      "sha256": "c777e06ba9807fbcd788de08eda81a75d5714e5f073901c3a9142b4a4272402f",
+      "kernel": "CFE",
+      "centered": false,
+      "asset": "ncars/ncars_conv/GATE_CFE-c777e06ba980.pt"
+    },
+    {
+      "key": "D28_FRAME_s23",
+      "sha256": "3ecc9bc78ae963a32bcf6ace8332d10f7d61e4d529060c4719f323b48fa30939",
+      "kernel": "FRAME",
+      "centered": false,
+      "asset": "ncars/ncars_conv/FRAME_s23-3ecc9bc78ae9.pt"
+    },
+    {
+      "key": "D28_FRAME_s24",
+      "sha256": "1709b816b0373c4cb79dc87072fdbe8e61311fc16373d07941e356691f16251b",
+      "kernel": "FRAME",
+      "centered": false,
+      "asset": "ncars/ncars_conv/FRAME_s24-1709b816b037.pt"
+    },
+    {
+      "key": "D28_FRAME_s25",
+      "sha256": "5cb61e0a6c79d9b19793f1858414d41ec23b8ce0b0302b02fc61d86dfd610ea6",
+      "kernel": "FRAME",
+      "centered": false,
+      "asset": "ncars/ncars_conv/FRAME_s25-5cb61e0a6c79.pt"
+    },
+    {
+      "key": "CENTER_FRAME",
+      "sha256": "68fd71416e62f6c5179f06c661f18cce02c03ba9ab962fc9e5d2c5f776c38527",
+      "kernel": "FRAME",
+      "centered": true,
+      "asset": "ncars/ncars_conv/CENTER_FRAME-68fd71416e62.pt"
+    },
+    {
+      "key": "D28_VOXEL_s23",
+      "sha256": "2603d2879ee702c10d467a673a8f0129fb1d576fd04ed55314fb7f67e8ad2e68",
+      "kernel": "VOXEL",
+      "centered": false,
+      "asset": "ncars/ncars_conv/VOXEL_s23-2603d2879ee7.pt"
+    },
+    {
+      "key": "D28_VOXEL_s24",
+      "sha256": "495eb440042ed9c44c2f8ca0c472c970a5c1e542ad6137118e26fe83093eb3d7",
+      "kernel": "VOXEL",
+      "centered": false,
+      "asset": "ncars/ncars_conv/VOXEL_s24-495eb440042e.pt"
+    },
+    {
+      "key": "D28_VOXEL_s25",
+      "sha256": "dc6333e44c62e88c527dbd418c7e81124ee2d9ef0d08b540e5f064c0515541ec",
+      "kernel": "VOXEL",
+      "centered": false,
+      "asset": "ncars/ncars_conv/VOXEL_s25-dc6333e44c62.pt"
+    },
+    {
+      "key": "CENTER_VOXEL",
+      "sha256": "2094afd2b22e4b342833ddbcd61c07b99f1a2921c178f0654b908d01e38e32e6",
+      "kernel": "VOXEL",
+      "centered": true,
+      "asset": "ncars/ncars_conv/CENTER_VOXEL-2094afd2b22e.pt"
+    }
+  ],
+  "config": {
+    "operator": "frozen_NCars_kernel",
+    "bound": 0.35,
+    "centered_controls_seed": 23,
+    "guard_sha256": "40b6145b5a7d606a9598a6a3be9bb602b413f9756878738d6411b2c3470a0b6d",
+    "runner_sha256": "30fc8c11eeb20e92ab457e35a610d9acab11f44e106ebd68482123aa8a90d067"
+  },
+  "labels_read": false,
+  "comparison": "virgin_blind",
+  "recorded_utc": "2026-12-02T08:35:43.363+00:00",
+  "original_record_sha256": "27ea5fc0f4e5e829cd2aed4fa5784e7294bdc5e42cc64e986dad2ee6a7a4a300"
+}

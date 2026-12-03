@@ -1,0 +1,25 @@
+{
+  "dataset": "lip",
+  "n": 4975,
+  "recorded_utc": "2026-12-02T08:29:50.955+00:00",
+  "release_sha256": "360741ddac366940247bc00b3401812381dfce3458736d006750b37c7428064a",
+  "prediction_sha256": "80bee3ab2f599f576247b3c1b1ac026866b51a08d1f144011eafd3d31c7f28ba",
+  "labels_read": false,
+  "test_accessed": true,
+  "health": {
+    "n": 4975,
+    "median_input": [
+      14403.0,
+      52.0,
+      1099948.0
+    ],
+    "activation_zero_fraction": 0.0,
+    "activation_fully_zero_fraction": 0.0,
+    "nan_fraction": 0.0,
+    "mean_confidence": 0.863667982310506,
+    "prediction_kl": 0.2540900864820703,
+    "prediction_entropy": 4.577732096906818
+  },
+  "original_record_sha256": "0397dadd8560287c7197c5bef40db8af61040692c40f12ab414e0353aaf7e087",
+  "portable_manifest_sha256": "60d62575cec97083b1be3d8eac66d6065b504c86e89f7813d360321d223ef3ec"
+}

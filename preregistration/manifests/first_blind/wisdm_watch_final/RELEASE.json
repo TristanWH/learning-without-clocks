@@ -1,0 +1,107 @@
+{
+  "dataset": "wisdm",
+  "tier": "tier1_virgin_blind",
+  "authorization_sha256": "aadbf5f79739f2c7f33b284f16db7a7f689fd42ab39a7e8b0e4de00417d37fcc",
+  "registration_sha256": "b7746f73214127437b2c59626f46caba4c3532d001de4b7d087258c69bd9dccf",
+  "expected_count": 8836,
+  "models": [
+    {
+      "key": "WISDM29_MR_and_ADD",
+      "sha256": "419e89657ea24b1e0e31c9c31e40a59335682674f368f837139d35d31512d6a0",
+      "asset": "wisdm/wisdm_watch_final/Legacy_MR_and_ADD-419e89657ea2.pkl"
+    },
+    {
+      "key": "WISDM29_FUSION_LOCK",
+      "sha256": "f2c39a061d0843d5ace5fa6bfe84011ddad248bd1759f23416ee751ee2cb0b7d",
+      "asset": "wisdm/wisdm_watch_final/Legacy_FUSION_LOCK-f2c39a061d08.json"
+    },
+    {
+      "key": "WISDM30_FUSION_FIT_ONLY",
+      "sha256": "69ed5bd342a2ed9240f2a01b1e2e7968ee994c09ce2dc4fb64e95879ed6f7374",
+      "asset": "wisdm/wisdm_watch_final/RawAxis_FUSION_FIT_ONLY-69ed5bd342a2.json"
+    },
+    {
+      "key": "WISDM29_TCN_s23",
+      "sha256": "5fd76b545f1855d1c3364764b53f95e52d89b45753eb801e36b31e3b8e783e04",
+      "asset": "wisdm/wisdm_watch_final/Legacy_TCN_s23-5fd76b545f18.pt"
+    },
+    {
+      "key": "WISDM29_ADD_s23",
+      "sha256": "593e243b5453b19cbde0a712861c86336ccc8512e5d413ba9a168f11159f2297",
+      "asset": "wisdm/wisdm_watch_final/Legacy_ADD_s23-593e243b5453.pt"
+    },
+    {
+      "key": "WISDM30_ADD_s23",
+      "sha256": "b3f787043762c413792489fc12261c7e9ba44ffc5ebb4607b093f6cf1e7b9375",
+      "asset": "wisdm/wisdm_watch_final/RawAxis_ADD_s23-b3f787043762.pt"
+    },
+    {
+      "key": "WISDM29_ADD_s24",
+      "sha256": "47813076b5882885a7bd1a8c3d5891dddc32d6ebeda9cacb1fb33b349e321201",
+      "asset": "wisdm/wisdm_watch_final/Legacy_ADD_s24-47813076b588.pt"
+    },
+    {
+      "key": "WISDM30_ADD_s24",
+      "sha256": "665c55d72739966fa6ea969564d7b0db0ce507e8d22233558f232b0666de74c0",
+      "asset": "wisdm/wisdm_watch_final/RawAxis_ADD_s24-665c55d72739.pt"
+    },
+    {
+      "key": "WISDM29_ADD_s25",
+      "sha256": "54ce9b81c53f2bfe42027bc9925ceb7327b751af485e4c2d90a8d545d8340b8c",
+      "asset": "wisdm/wisdm_watch_final/Legacy_ADD_s25-54ce9b81c53f.pt"
+    },
+    {
+      "key": "WISDM30_ADD_s25",
+      "sha256": "82980aed92144ac5192941de36850241129b6868f317f56404aa2e0c66ff3204",
+      "asset": "wisdm/wisdm_watch_final/RawAxis_ADD_s25-82980aed9214.pt"
+    },
+    {
+      "key": "WISDM29_CFE_s23",
+      "sha256": "70af286299ab2efb6b520b48b6010f95bb244604f76c5a818a4645b6bca17016",
+      "asset": "wisdm/wisdm_watch_final/Legacy_CFE_s23-70af286299ab.pt"
+    },
+    {
+      "key": "WISDM30_CFE_s23",
+      "sha256": "f09fa4b257c509fc6bb67abc89bd17d74f532379ca19f84151a57f4fab77a989",
+      "asset": "wisdm/wisdm_watch_final/RawAxis_CFE_s23-f09fa4b257c5.pt"
+    },
+    {
+      "key": "WISDM29_CFE_s24",
+      "sha256": "d704bd9076715088a094457e601d910824eed215d981b30a159b35f613185978",
+      "asset": "wisdm/wisdm_watch_final/Legacy_CFE_s24-d704bd907671.pt"
+    },
+    {
+      "key": "WISDM30_CFE_s24",
+      "sha256": "2803a02f7fb3140a32bbce508c07dac702e0f20f05902a372546fe03e2a2c8e2",
+      "asset": "wisdm/wisdm_watch_final/RawAxis_CFE_s24-2803a02f7fb3.pt"
+    },
+    {
+      "key": "WISDM29_CFE_s25",
+      "sha256": "e3ecc1a690bfc08b45e36affe3f74decf96b09ecd055df2fbb60fe0d4b1add39",
+      "asset": "wisdm/wisdm_watch_final/Legacy_CFE_s25-e3ecc1a690bf.pt"
+    },
+    {
+      "key": "WISDM30_CFE_s25",
+      "sha256": "ea112432d447fd578755cb1fe31710d8d92ec2deb36ee711a0791256ccbca703",
+      "asset": "wisdm/wisdm_watch_final/RawAxis_CFE_s25-ea112432d447.pt"
+    }
+  ],
+  "config": {
+    "panel": "watch",
+    "authorization": "internal reference omitted",
+    "input_sha256": "3d1b3fbb6ebb1160e5c118823a379767a6ae43a479520fd730b63484cfecd2fb",
+    "input_columns": [
+      "anonymous_window_id",
+      "sensor_bounds",
+      "relative_time_ns",
+      "xyz"
+    ],
+    "window_seconds": 5,
+    "label_map_read": false,
+    "entry_sha256": "9904ba7269d04c1ec197c15b596de63071218a7223cfd52de00c0b45430744d1"
+  },
+  "labels_read": false,
+  "comparison": "virgin_blind",
+  "recorded_utc": "2026-12-02T09:35:34.613+00:00",
+  "original_record_sha256": "38c0a153500a51423efd7b69038fd32238b1c3696bb57c65acfa0dd40e387222"
+}

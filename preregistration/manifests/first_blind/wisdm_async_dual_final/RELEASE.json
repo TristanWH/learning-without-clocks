@@ -1,0 +1,107 @@
+{
+  "dataset": "wisdm",
+  "tier": "tier1_virgin_blind",
+  "authorization_sha256": "aadbf5f79739f2c7f33b284f16db7a7f689fd42ab39a7e8b0e4de00417d37fcc",
+  "registration_sha256": "b7746f73214127437b2c59626f46caba4c3532d001de4b7d087258c69bd9dccf",
+  "expected_count": 8731,
+  "models": [
+    {
+      "key": "WISDM29_MR_and_ADD",
+      "sha256": "3d56f1fcf398c354f25e7ca8b21f37689a8b5b6a680bc12e6f4df19a56f38e2e",
+      "asset": "wisdm/wisdm_async_dual_final/Legacy_MR_and_ADD-3d56f1fcf398.pkl"
+    },
+    {
+      "key": "WISDM29_FUSION_LOCK",
+      "sha256": "e456dbc71bbc5ff57a19398d6ff1fc836a49cfb0cc76114fe17ba39d74c2fbf8",
+      "asset": "wisdm/wisdm_async_dual_final/Legacy_FUSION_LOCK-e456dbc71bbc.json"
+    },
+    {
+      "key": "WISDM30_FUSION_FIT_ONLY",
+      "sha256": "36bb798be1727d54955ac3c52cbee974e757dab8f5ae50e9f5304249be02c63b",
+      "asset": "wisdm/wisdm_async_dual_final/RawAxis_FUSION_FIT_ONLY-36bb798be172.json"
+    },
+    {
+      "key": "WISDM29_TCN_s23",
+      "sha256": "f30f96692161352c4132cd80595db72ad64af1541396920ace089df517436b76",
+      "asset": "wisdm/wisdm_async_dual_final/Legacy_TCN_s23-f30f96692161.pt"
+    },
+    {
+      "key": "WISDM29_ADD_s23",
+      "sha256": "ac5f00d086650b9f877e13a31ee3ae2f9dfbc39b209eaf4f42f0021c2d812f42",
+      "asset": "wisdm/wisdm_async_dual_final/Legacy_ADD_s23-ac5f00d08665.pt"
+    },
+    {
+      "key": "WISDM30_ADD_s23",
+      "sha256": "0cc0ec6acd9f95629381a2af4eb0ba06e2c362ec7a7b7c312736a0b0b036161b",
+      "asset": "wisdm/wisdm_async_dual_final/RawAxis_ADD_s23-0cc0ec6acd9f.pt"
+    },
+    {
+      "key": "WISDM29_ADD_s24",
+      "sha256": "144cd0e22e391568a8b02901d537bee97d963318d5e07e42e82e055b4360df31",
+      "asset": "wisdm/wisdm_async_dual_final/Legacy_ADD_s24-144cd0e22e39.pt"
+    },
+    {
+      "key": "WISDM30_ADD_s24",
+      "sha256": "1105d3b51091145850433b23e5c0f03374a2f4e0cb4f4144a77c3ab3e1dfc575",
+      "asset": "wisdm/wisdm_async_dual_final/RawAxis_ADD_s24-1105d3b51091.pt"
+    },
+    {
+      "key": "WISDM29_ADD_s25",
+      "sha256": "e97beabc02ae1853bb686c2c5d3b2d5826df198ed3085dacb54542aaf532e580",
+      "asset": "wisdm/wisdm_async_dual_final/Legacy_ADD_s25-e97beabc02ae.pt"
+    },
+    {
+      "key": "WISDM30_ADD_s25",
+      "sha256": "a5a4e72dfb051d241988d2ad9e3d911a9efc2898b4c0a137ea8109ab40165e59",
+      "asset": "wisdm/wisdm_async_dual_final/RawAxis_ADD_s25-a5a4e72dfb05.pt"
+    },
+    {
+      "key": "WISDM29_CFE_s23",
+      "sha256": "7d44fe1403d33355c7a3a937b689d165fc9cad967a98ac0a547834e093134b35",
+      "asset": "wisdm/wisdm_async_dual_final/Legacy_CFE_s23-7d44fe1403d3.pt"
+    },
+    {
+      "key": "WISDM30_CFE_s23",
+      "sha256": "0b5761562697240a8657efb14fda22e9783af345e2f6b7b84982070bdc21e240",
+      "asset": "wisdm/wisdm_async_dual_final/RawAxis_CFE_s23-0b5761562697.pt"
+    },
+    {
+      "key": "WISDM29_CFE_s24",
+      "sha256": "a8fc6c030d8a1a42e7d896689b72b29d81d444e3daae82ea932c2ff99709faeb",
+      "asset": "wisdm/wisdm_async_dual_final/Legacy_CFE_s24-a8fc6c030d8a.pt"
+    },
+    {
+      "key": "WISDM30_CFE_s24",
+      "sha256": "c1edadf76aa91fbfaee13ecc55ce3d3d722e696d7c5af8880ca546e22256895e",
+      "asset": "wisdm/wisdm_async_dual_final/RawAxis_CFE_s24-c1edadf76aa9.pt"
+    },
+    {
+      "key": "WISDM29_CFE_s25",
+      "sha256": "90cb436c71152ccd3a38d1e04d094694d6a6fd30c95c64583212f428f13bfb19",
+      "asset": "wisdm/wisdm_async_dual_final/Legacy_CFE_s25-90cb436c7115.pt"
+    },
+    {
+      "key": "WISDM30_CFE_s25",
+      "sha256": "7a852003521317eac82e7ebb0871d6a444b2db8c332e037e3ab951597b014822",
+      "asset": "wisdm/wisdm_async_dual_final/RawAxis_CFE_s25-7a8520035213.pt"
+    }
+  ],
+  "config": {
+    "panel": "async_dual",
+    "authorization": "internal reference omitted",
+    "input_sha256": "b5313f68872e216b8886054d503e9c2cb708c3b9460b659c264dd2daf5b19ee5",
+    "input_columns": [
+      "anonymous_window_id",
+      "sensor_bounds",
+      "relative_time_ns",
+      "xyz"
+    ],
+    "window_seconds": 5,
+    "label_map_read": false,
+    "entry_sha256": "9904ba7269d04c1ec197c15b596de63071218a7223cfd52de00c0b45430744d1"
+  },
+  "labels_read": false,
+  "comparison": "virgin_blind",
+  "recorded_utc": "2026-12-02T09:35:34.908+00:00",
+  "original_record_sha256": "3fcd8edd48a123e5decb457d3a2af74d57ff40db4254f09585d49de37017e4b7"
+}

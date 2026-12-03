@@ -1,0 +1,79 @@
+{
+  "dataset": "lip",
+  "tier": "tier2_v2_supplement",
+  "authorization_sha256": "aadbf5f79739f2c7f33b284f16db7a7f689fd42ab39a7e8b0e4de00417d37fcc",
+  "registration_sha256": "b7746f73214127437b2c59626f46caba4c3532d001de4b7d087258c69bd9dccf",
+  "expected_count": 4975,
+  "models": [
+    {
+      "fold": 0,
+      "prediction_sha256": "f0ad4caeb89ffc69395b688894d2b2a99d23d7d208dab9e6a44828bba3b02f64",
+      "weights": {
+        "MSTP": "d97a30f736aefa4512f6128a2d39e24e83ba649a7665f41e0167ea8d09ddad6a",
+        "BiErlang_CFE": "346cb2631146fded310050203b548787587cee114221348509e3f98ed21f3448",
+        "BiErlang_NS": "50c8a94f9630c3950448f4024f18e64c1f4aa0b86a9650fb31bd5ef5b07e77ad",
+        "PhaseReadout": "9ef50c33d789f5d58a6e74d44d5833abde7ee3e7ce6d96d52693b86dd2a15156"
+      }
+    },
+    {
+      "fold": 1,
+      "prediction_sha256": "12225e53190d70454f04885f02090c066d608bfd134e70a66b4eb57caa245b97",
+      "weights": {
+        "MSTP": "f3a324f9daa26a8c990b253b1d553eeaf2f90b7b813eb42b68436e9199f0e017",
+        "BiErlang_CFE": "459dcb28b11266e906f2b0fb0d110d50e25e7b9090e66b9147b99ac8e1ace431",
+        "BiErlang_NS": "eb1ab33582f188ba0e86ed6cea2a1ea7ed673e0c46a4bed1040616ae2d03764c",
+        "PhaseReadout": "000abd9545780318c331e0cb26e9dc8a4e7f551e56a3a60d66063abfa16e211a"
+      }
+    },
+    {
+      "fold": 2,
+      "prediction_sha256": "890a6e8de78611c60bfd20ce33d18554fb98d1a992758e3bd944ae49bd87fd5b",
+      "weights": {
+        "MSTP": "dd47ae70486c35585354af9f7ba42467b282446931f33c09d7a582c2a5e360bd",
+        "BiErlang_CFE": "5b9a71e9534665a34378d0888cd48013ef801695e54aa0abc1c8377a62860198",
+        "BiErlang_NS": "80fd41fc18c6bb5b4cd36b152dd4b9da38503e254d6aa649d787863c3f34301c",
+        "PhaseReadout": "90508071c622391021b0e5a5e9e0613034886a0a84c87c8ff21ede194ac3d306"
+      }
+    },
+    {
+      "fold": 3,
+      "prediction_sha256": "0cec5c4d593e3f171cd74ef40f4100b958bfa578a20072d31382434de6ca55dd",
+      "weights": {
+        "MSTP": "c6d94ba50706c37c95a1c3677d6ed17cbb358a520bfd0e72aa6d076aac319153",
+        "BiErlang_CFE": "c2d4fb114996f47cf327d2554efece91b4dc4d02d86078826a5428322eb6f269",
+        "BiErlang_NS": "f89e39b36f94eda401653bde401b6b3702abf44eac278ecbf1c386119fe1d26b",
+        "PhaseReadout": "b34c0b25eeb6fc7014a3c53fa9777723b66794719b66f5fb53848d7eaab4eefa"
+      }
+    },
+    {
+      "fold": 4,
+      "prediction_sha256": "f445222a9b0842f538603f048fe7e028000b2d4a056d1ab09ea453740def166f",
+      "weights": {
+        "MSTP": "7e5c26c291d70e1c2303c316ced2be037e23052ae92841ac4bc4caa364e9aa94",
+        "BiErlang_CFE": "528c124778762d9d8bd82ed7eff6515dbfcc8820e59d89cf012380334fa017c8",
+        "BiErlang_NS": "d94dc315935febbada4a19cd72cf5bc3e4a77e11dcb7a3547450bee953a428a1",
+        "PhaseReadout": "9120515fba5e920da79c14211cddc3b53f0fdea901f571de109ce88f6733a198"
+      }
+    }
+  ],
+  "config": {
+    "scope": "500",
+    "fusion_lock_sha256": "8d1d6a04a94e0e38da69447db47d9bac64556364f82e16b17546af9739fd7c27",
+    "weights": [
+      0.6520811667232342,
+      0.10220726366455207,
+      0.08166570008370215,
+      0.16404586952851166
+    ],
+    "temperature": [
+      2.336996804669535,
+      1.7042101786191053,
+      1.7557828447399426,
+      1.839421006380702
+    ]
+  },
+  "labels_read": false,
+  "comparison": "post_exposure_v2_comparison",
+  "recorded_utc": "2026-12-02T08:45:40.799+00:00",
+  "original_record_sha256": "e1f66cecac187ec944eaccfe08c486199b1b7915ba23f95da231898f38024868"
+}

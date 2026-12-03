@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "Please cite the paper and the version of the code used."
+title: "Learning Without Clocks: Partition-Invariant Neural Networks"
+type: software
+version: 1.0.0
+license: MIT
+authors:
+  - {family-names: Wang, given-names: Han}
+  - {family-names: Bao, given-names: Jingyuan}
+  - {family-names: Wu, given-names: Juntao}
+  - {family-names: Zhou, given-names: Saiao}
+  - {family-names: Nie, given-names: Yuman}
+preferred-citation:
+  type: article
+  title: "Learning Without Clocks: Partition-Invariant Neural Networks"
+  authors:
+    - {family-names: Wang, given-names: Han}
+    - {family-names: Bao, given-names: Jingyuan}
+    - {family-names: Wu, given-names: Juntao}
+    - {family-names: Zhou, given-names: Saiao}
+    - {family-names: Nie, given-names: Yuman}
+  year: 2026
+  doi: 10.48550/arXiv.2610.37823
+  url: https://arxiv.org/abs/2610.37823

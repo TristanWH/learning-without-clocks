@@ -1,0 +1,83 @@
+{
+  "dataset": "lip",
+  "n": 4975,
+  "recorded_utc": "2026-12-02T08:45:39.787+00:00",
+  "release_sha256": "b1ae5265bd14ac6703ad6de11d97fc2619e512dab8553c43d49e988f7354c824",
+  "prediction_sha256": "189f67e9f4157352a52b8faf79916093105f4f4948516495f530c250621699a9",
+  "labels_read": false,
+  "test_accessed": true,
+  "health": {
+    "0": {
+      "n": 4975,
+      "median_input": [
+        14403.0,
+        52.0,
+        1099948.0
+      ],
+      "activation_zero_fraction": 0.0,
+      "activation_fully_zero_fraction": 0.0,
+      "nan_fraction": 0.0,
+      "mean_confidence": 0.8669686243492155,
+      "prediction_kl": 0.25381410267071985,
+      "prediction_entropy": 4.581874957495555
+    },
+    "1": {
+      "n": 4975,
+      "median_input": [
+        14403.0,
+        52.0,
+        1099948.0
+      ],
+      "activation_zero_fraction": 0.0,
+      "activation_fully_zero_fraction": 0.0,
+      "nan_fraction": 0.0,
+      "mean_confidence": 0.8627858470672339,
+      "prediction_kl": 0.1452546767042489,
+      "prediction_entropy": 4.578714610811126
+    },
+    "2": {
+      "n": 4975,
+      "median_input": [
+        14403.0,
+        52.0,
+        1099948.0
+      ],
+      "activation_zero_fraction": 0.0,
+      "activation_fully_zero_fraction": 0.0,
+      "nan_fraction": 0.0,
+      "mean_confidence": 0.863667982310506,
+      "prediction_kl": 0.2540900864820703,
+      "prediction_entropy": 4.577732096906818
+    },
+    "3": {
+      "n": 4975,
+      "median_input": [
+        14403.0,
+        52.0,
+        1099948.0
+      ],
+      "activation_zero_fraction": 0.0,
+      "activation_fully_zero_fraction": 0.0,
+      "nan_fraction": 0.0,
+      "mean_confidence": 0.8679293140963693,
+      "prediction_kl": 0.26297324180793474,
+      "prediction_entropy": 4.5734866767104005
+    },
+    "4": {
+      "n": 4975,
+      "median_input": [
+        14403.0,
+        52.0,
+        1099948.0
+      ],
+      "activation_zero_fraction": 0.0,
+      "activation_fully_zero_fraction": 0.0,
+      "nan_fraction": 0.0,
+      "mean_confidence": 0.865245856166485,
+      "prediction_kl": 0.2576463244841936,
+      "prediction_entropy": 4.576669217740988
+    }
+  },
+  "original_record_sha256": "6c1a6d9dd65974bdecb286f61c9c6fcf28bae69fcc6bc35cc1021418af4a5f82",
+  "portable_manifest_sha256": "23e3338431aa18a96ed1b314e588d9e79c9d156b325a99f5b8634fe652492511"
+}

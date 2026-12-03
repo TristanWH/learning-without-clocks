@@ -1,0 +1,110 @@
+{
+  "dataset": "p12_b",
+  "n": 4000,
+  "recorded_utc": "2026-12-02T08:23:21.989+00:00",
+  "release_sha256": "92ee06d2c1ce74a7bd1daa004608593ea25c3b6c22ff5787e7b9256a256a30a5",
+  "prediction_sha256": "26595bce559bf812e2571224c5156490f2b6ac1ba6d522e8efd9e6b26f0d8a6f",
+  "labels_read": false,
+  "test_accessed": true,
+  "health": {
+    "check": {
+      "n": 4000,
+      "median_input": [
+        428.0,
+        34.0,
+        2852.0
+      ],
+      "activation_zero_fraction": 0.306420177383592,
+      "activation_fully_zero_fraction": 0.0,
+      "nan_fraction": 0.0,
+      "mean_confidence": 0.9130287257879972,
+      "prediction_kl": 0.0006203455982758713,
+      "prediction_entropy": 0.39273434753341124
+    },
+    "tie": {
+      "ADD_SWA": {
+        "flips": 0,
+        "max_abs_logit": 0.0
+      },
+      "ADD_s23": {
+        "flips": 0,
+        "max_abs_logit": 0.0
+      },
+      "ADD_s24": {
+        "flips": 0,
+        "max_abs_logit": 0.0
+      },
+      "ADD_s25": {
+        "flips": 0,
+        "max_abs_logit": 0.0
+      },
+      "CFE_s23": {
+        "flips": 0,
+        "max_abs_logit": 0.0
+      },
+      "CFE_s24": {
+        "flips": 0,
+        "max_abs_logit": 0.0
+      },
+      "CFE_s25": {
+        "flips": 0,
+        "max_abs_logit": 0.0
+      },
+      "GATED_s23": {
+        "flips": 0,
+        "max_abs_logit": 0.0
+      },
+      "GATED_s24": {
+        "flips": 0,
+        "max_abs_logit": 0.0
+      },
+      "GATED_s25": {
+        "flips": 0,
+        "max_abs_logit": 0.0
+      },
+      "GRU_s23": {
+        "flips": 437,
+        "max_abs_logit": 4.874638557434082
+      },
+      "GRU_s24": {
+        "flips": 502,
+        "max_abs_logit": 4.848591446876526
+      },
+      "GRU_s25": {
+        "flips": 355,
+        "max_abs_logit": 5.281339168548584
+      },
+      "DECAY_GRU_s23": {
+        "flips": 492,
+        "max_abs_logit": 4.928980708122253
+      },
+      "DECAY_GRU_s24": {
+        "flips": 494,
+        "max_abs_logit": 4.8993306159973145
+      },
+      "DECAY_GRU_s25": {
+        "flips": 364,
+        "max_abs_logit": 5.480771541595459
+      }
+    },
+    "tpp": {
+      "CFE_EXACT": {
+        "nll_nats_per_event": 1.472137212753296,
+        "top1": 0.1312229186296463,
+        "events": 1742188
+      },
+      "ADD_EXACT": {
+        "nll_nats_per_event": 1.4533296823501587,
+        "top1": 0.1308458149433136,
+        "events": 1742188
+      },
+      "CFE_GL20": {
+        "nll_nats_per_event": 1.4720741510391235,
+        "top1": 0.1312229186296463,
+        "events": 1742188
+      }
+    }
+  },
+  "original_record_sha256": "83aab285db2676e822c144be33e7cc35881fc170bd0088296ed45d324d774e65",
+  "portable_manifest_sha256": "49e8e696331e36ef40fe3923d40a94f878c12731a7a537c8d5ec174abbdaa80b"
+}

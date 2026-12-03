@@ -1,0 +1,349 @@
+{
+  "dataset": "sc",
+  "n": 11005,
+  "recorded_utc": "2026-12-02T09:34:34.001+00:00",
+  "release_sha256": "a090962551f93fa8ebab00f13d4a77b8a70bd649a2889f0ed120c901ebbff4fb",
+  "prediction_sha256": "6071564f21ffd9b250f86aaf999dd62a1d22144aa0724f66b1d3a53f0b0ed425",
+  "labels_read": false,
+  "test_accessed": true,
+  "health": {
+    "CFE_8000": {
+      "n": 11005,
+      "median_input": [
+        16000.0,
+        0.002288818359375,
+        0.0
+      ],
+      "activation_zero_fraction": 0.724002413675602,
+      "activation_fully_zero_fraction": 0.0001817355747387551,
+      "nan_fraction": 0.0,
+      "mean_confidence": 0.7617193546141077,
+      "prediction_kl": 0.0019613104948071037,
+      "prediction_entropy": 3.495837604403083
+    },
+    "ADD_8000": {
+      "n": 11005,
+      "median_input": [
+        16000.0,
+        0.002288818359375,
+        0.0
+      ],
+      "activation_zero_fraction": 0.724002413675602,
+      "activation_fully_zero_fraction": 0.0001817355747387551,
+      "nan_fraction": 0.0,
+      "mean_confidence": 0.7612074730542913,
+      "prediction_kl": 0.0017229860016689472,
+      "prediction_entropy": 3.493717139432763
+    },
+    "DSCNN_FIXED_CLOCK_8000": {
+      "n": 11005,
+      "median_input": [
+        16000.0,
+        0.002288818359375,
+        0.0
+      ],
+      "activation_zero_fraction": 0.018884029986369833,
+      "activation_fully_zero_fraction": 0.0,
+      "nan_fraction": 0.0,
+      "mean_confidence": 0.6972790992487458,
+      "prediction_kl": 0.0030540895292329277,
+      "prediction_entropy": 3.2653663542616584
+    },
+    "DSCNN_RATE_SCALED_8000": {
+      "n": 11005,
+      "median_input": [
+        16000.0,
+        0.002288818359375,
+        0.0
+      ],
+      "activation_zero_fraction": 0.24035246038442637,
+      "activation_fully_zero_fraction": 0.0,
+      "nan_fraction": 0.0,
+      "mean_confidence": 0.8181097530989634,
+      "prediction_kl": 0.002574922094060675,
+      "prediction_entropy": 3.493680297974602
+    },
+    "CFE_12000": {
+      "n": 11005,
+      "median_input": [
+        16000.0,
+        0.002288818359375,
+        0.0
+      ],
+      "activation_zero_fraction": 0.7028062492900954,
+      "activation_fully_zero_fraction": 0.0001817355747387551,
+      "nan_fraction": 0.0,
+      "mean_confidence": 0.784006978728483,
+      "prediction_kl": 0.0020258342401398284,
+      "prediction_entropy": 3.4912721220581697
+    },
+    "ADD_12000": {
+      "n": 11005,
+      "median_input": [
+        16000.0,
+        0.002288818359375,
+        0.0
+      ],
+      "activation_zero_fraction": 0.7028062492900954,
+      "activation_fully_zero_fraction": 0.0001817355747387551,
+      "nan_fraction": 0.0,
+      "mean_confidence": 0.7910818309590444,
+      "prediction_kl": 0.0018209685521548055,
+      "prediction_entropy": 3.4891927357763373
+    },
+    "DSCNN_FIXED_CLOCK_12000": {
+      "n": 11005,
+      "median_input": [
+        16000.0,
+        0.002288818359375,
+        0.0
+      ],
+      "activation_zero_fraction": 0.01916868422199125,
+      "activation_fully_zero_fraction": 0.0,
+      "nan_fraction": 0.0,
+      "mean_confidence": 0.8223391701218108,
+      "prediction_kl": 0.0025721449797742038,
+      "prediction_entropy": 3.4649134989295134
+    },
+    "DSCNN_RATE_SCALED_12000": {
+      "n": 11005,
+      "median_input": [
+        16000.0,
+        0.002288818359375,
+        0.0
+      ],
+      "activation_zero_fraction": 0.09280220493467718,
+      "activation_fully_zero_fraction": 0.0,
+      "nan_fraction": 0.0,
+      "mean_confidence": 0.8539743284893301,
+      "prediction_kl": 0.0025990411412022962,
+      "prediction_entropy": 3.4929937285445347
+    },
+    "CFE_16000": {
+      "n": 11005,
+      "median_input": [
+        16000.0,
+        0.002288818359375,
+        0.0
+      ],
+      "activation_zero_fraction": 0.6845051255111313,
+      "activation_fully_zero_fraction": 0.0001817355747387551,
+      "nan_fraction": 0.0,
+      "mean_confidence": 0.8248571065773698,
+      "prediction_kl": 0.0019923507983372374,
+      "prediction_entropy": 3.4925289213565676
+    },
+    "ADD_16000": {
+      "n": 11005,
+      "median_input": [
+        16000.0,
+        0.002288818359375,
+        0.0
+      ],
+      "activation_zero_fraction": 0.6845051255111313,
+      "activation_fully_zero_fraction": 0.0001817355747387551,
+      "nan_fraction": 0.0,
+      "mean_confidence": 0.8262792389773879,
+      "prediction_kl": 0.0018400579102230835,
+      "prediction_entropy": 3.490388343475622
+    },
+    "DSCNN_FIXED_CLOCK_16000": {
+      "n": 11005,
+      "median_input": [
+        16000.0,
+        0.002288818359375,
+        0.0
+      ],
+      "activation_zero_fraction": 0.019388450518780888,
+      "activation_fully_zero_fraction": 0.0,
+      "nan_fraction": 0.0,
+      "mean_confidence": 0.8582498425850539,
+      "prediction_kl": 0.0026120055376905936,
+      "prediction_entropy": 3.4890330636353952
+    },
+    "DSCNN_RATE_SCALED_16000": {
+      "n": 11005,
+      "median_input": [
+        16000.0,
+        0.002288818359375,
+        0.0
+      ],
+      "activation_zero_fraction": 0.019388450518780888,
+      "activation_fully_zero_fraction": 0.0,
+      "nan_fraction": 0.0,
+      "mean_confidence": 0.8582498425850539,
+      "prediction_kl": 0.0026120055376905936,
+      "prediction_entropy": 3.4890330636353952
+    },
+    "CFE_24000": {
+      "n": 11005,
+      "median_input": [
+        16000.0,
+        0.002288818359375,
+        0.0
+      ],
+      "activation_zero_fraction": 0.6774854505054521,
+      "activation_fully_zero_fraction": 0.0001817355747387551,
+      "nan_fraction": 0.0,
+      "mean_confidence": 0.8088763664857819,
+      "prediction_kl": 0.002050106758115846,
+      "prediction_entropy": 3.4922586628319467
+    },
+    "ADD_24000": {
+      "n": 11005,
+      "median_input": [
+        16000.0,
+        0.002288818359375,
+        0.0
+      ],
+      "activation_zero_fraction": 0.6774854505054521,
+      "activation_fully_zero_fraction": 0.0001817355747387551,
+      "nan_fraction": 0.0,
+      "mean_confidence": 0.8087128052649607,
+      "prediction_kl": 0.001989337517947362,
+      "prediction_entropy": 3.4903161048526257
+    },
+    "DSCNN_FIXED_CLOCK_24000": {
+      "n": 11005,
+      "median_input": [
+        16000.0,
+        0.002288818359375,
+        0.0
+      ],
+      "activation_zero_fraction": 0.08539156034726231,
+      "activation_fully_zero_fraction": 0.0,
+      "nan_fraction": 0.0,
+      "mean_confidence": 0.5450330027544542,
+      "prediction_kl": 0.0029136240606938914,
+      "prediction_entropy": 3.4167494608109017
+    },
+    "DSCNN_RATE_SCALED_24000": {
+      "n": 11005,
+      "median_input": [
+        16000.0,
+        0.002288818359375,
+        0.0
+      ],
+      "activation_zero_fraction": 0.018993940602138173,
+      "activation_fully_zero_fraction": 0.0,
+      "nan_fraction": 0.0,
+      "mean_confidence": 0.8635169931730997,
+      "prediction_kl": 0.0026260555996138694,
+      "prediction_entropy": 3.4893534836346163
+    },
+    "CFE_44100": {
+      "n": 11005,
+      "median_input": [
+        16000.0,
+        0.002288818359375,
+        0.0
+      ],
+      "activation_zero_fraction": 0.6780451499318492,
+      "activation_fully_zero_fraction": 0.0001817355747387551,
+      "nan_fraction": 0.0,
+      "mean_confidence": 0.8066317767405824,
+      "prediction_kl": 0.0020675289384116443,
+      "prediction_entropy": 3.4921455725327823
+    },
+    "ADD_44100": {
+      "n": 11005,
+      "median_input": [
+        16000.0,
+        0.002288818359375,
+        0.0
+      ],
+      "activation_zero_fraction": 0.6780451499318492,
+      "activation_fully_zero_fraction": 0.0001817355747387551,
+      "nan_fraction": 0.0,
+      "mean_confidence": 0.80729907160013,
+      "prediction_kl": 0.0019730185900565383,
+      "prediction_entropy": 3.4901839386907296
+    },
+    "DSCNN_FIXED_CLOCK_44100": {
+      "n": 11005,
+      "median_input": [
+        16000.0,
+        0.002288818359375,
+        0.0
+      ],
+      "activation_zero_fraction": 0.23655104514537187,
+      "activation_fully_zero_fraction": 0.0,
+      "nan_fraction": 0.0,
+      "mean_confidence": 0.21170536147829133,
+      "prediction_kl": 0.0013414172281162645,
+      "prediction_entropy": 3.3104795386537993
+    },
+    "DSCNN_RATE_SCALED_44100": {
+      "n": 11005,
+      "median_input": [
+        16000.0,
+        0.002288818359375,
+        0.0
+      ],
+      "activation_zero_fraction": 0.018881329451362554,
+      "activation_fully_zero_fraction": 0.0,
+      "nan_fraction": 0.0,
+      "mean_confidence": 0.8652308623234097,
+      "prediction_kl": 0.0026648054702430343,
+      "prediction_entropy": 3.489319062690515
+    },
+    "CFE_8k_back16": {
+      "n": 11005,
+      "median_input": [
+        16000.0,
+        0.002288818359375,
+        0.0
+      ],
+      "activation_zero_fraction": 0.6945787461665153,
+      "activation_fully_zero_fraction": 0.0001817355747387551,
+      "nan_fraction": 0.0,
+      "mean_confidence": 0.7860278332134585,
+      "prediction_kl": 0.0021292911049239707,
+      "prediction_entropy": 3.4963723549907475
+    },
+    "ADD_8k_back16": {
+      "n": 11005,
+      "median_input": [
+        16000.0,
+        0.002288818359375,
+        0.0
+      ],
+      "activation_zero_fraction": 0.6945787461665153,
+      "activation_fully_zero_fraction": 0.0001817355747387551,
+      "nan_fraction": 0.0,
+      "mean_confidence": 0.7880434757052011,
+      "prediction_kl": 0.0017713057132171786,
+      "prediction_entropy": 3.4940992312366834
+    },
+    "DSCNN_FIXED_CLOCK_8k_back16": {
+      "n": 11005,
+      "median_input": [
+        16000.0,
+        0.002288818359375,
+        0.0
+      ],
+      "activation_zero_fraction": 0.147005883225621,
+      "activation_fully_zero_fraction": 0.0,
+      "nan_fraction": 0.0,
+      "mean_confidence": 0.8185016927703274,
+      "prediction_kl": 0.00260787703004085,
+      "prediction_entropy": 3.4936835069141248
+    },
+    "DSCNN_RATE_SCALED_8k_back16": {
+      "n": 11005,
+      "median_input": [
+        16000.0,
+        0.002288818359375,
+        0.0
+      ],
+      "activation_zero_fraction": 0.147005883225621,
+      "activation_fully_zero_fraction": 0.0,
+      "nan_fraction": 0.0,
+      "mean_confidence": 0.8185016927703274,
+      "prediction_kl": 0.00260787703004085,
+      "prediction_entropy": 3.4936835069141248
+    }
+  },
+  "original_record_sha256": "9e8b6efc026bed787a9ae866c328cfe437a6b545a1a1d17bc9f67a52b654e613",
+  "portable_manifest_sha256": "0135f29444b1801fd99cd28c483d99bfaa4bf467570f36407bf0229839b0dbbc"
+}

@@ -1,0 +1,19 @@
+{
+  "dataset": "wisdm",
+  "n": 8836,
+  "recorded_utc": "2026-12-02T09:36:39.022+00:00",
+  "release_sha256": "38c0a153500a51423efd7b69038fd32238b1c3696bb57c65acfa0dd40e387222",
+  "prediction_sha256": "1f01d1213191ec84f681017f4e6f4cc344f7582d4a704e2679b401a5cf892013",
+  "labels_read": false,
+  "test_accessed": true,
+  "health": {
+    "finite": true,
+    "unique_ids": true,
+    "raw_numeric_and_chronology_checked": true,
+    "sensor_only": true,
+    "classes": 18,
+    "methods": 20
+  },
+  "original_record_sha256": "27ad86cf023b1825d078751217beb22a66af8821d516bd6824ea58b7ab14c007",
+  "portable_manifest_sha256": "afe9de9d1e7e48f31a33068b9e0534656244023e4fb1763ba8f8d89340f0ebcf"
+}
