@@ -1,14 +1,32 @@
-# Learning Without Clocks: Partition-Invariant Neural Networks
+# Learning Without Clocks: Tie Invariance and the State Cost of Event Order
 
 [![Preprint](https://img.shields.io/badge/arXiv-2610.37823-b31b1b.svg)](https://arxiv.org/abs/2610.37823)
 [![License](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 [![Runtime](https://img.shields.io/badge/Python-3.9%2B-blue.svg)](pyproject.toml)
 
-**Han Wang, Jingyuan Bao, Juntao Wu, Saiao Zhou, Yuman Nie**
+**Han Wang, Yiling Ma, Jingyuan Bao, Wanjia Huang, Juntao Wu, Saiao Zhou, and Yuman Nie**
 
-Hefei Institutes of Physical Science, Chinese Academy of Sciences, and University of Science and Technology of China
+Han Wang and Yiling Ma contributed equally. Yuman Nie is the corresponding author.
 
-CFE layers evolve in physical time and apply commuting event updates. Partition boundaries and the serialization of a tie group preserve the result. A delayed trace lets the layer retain event order, with an effect that goes to zero as two timestamps converge. The executable checks cover exact drift, affine scan, TM hierarchy, a finite additive-state collision, interpolated crossings, and the closed point-process compensator.
+Hefei Institutes of Physical Science, Chinese Academy of Sciences · Yale University · University of Science and Technology of China
+
+How can a model ignore the order in which simultaneous events are stored and still tell which event arrived first at positive lag? The clock-free event (CFE) layer writes an impulse at each arrival and reads a delayed trace. The trace starts at zero, so the updates commute at a tie. At positive lag, the trace records the influence of earlier arrivals.
+
+The revised manuscript studies the state needed to accumulate a recency-weighted causal pair sum. Under the stated continuity assumptions, three real coordinates per site are necessary and sufficient for the scalar target. The repository includes checks for exact drift, the affine scan, the time-mediated hierarchy, a finite additive-state collision, interpolated crossings and the closed-form point-process compensator.
+
+## Guide to the revised manuscript
+
+| Question | Main text | Supplement |
+|---|---|---|
+| What makes ties and packet boundaries harmless? | Sections 3–4 and Table 5(a) | Table S0, Tables S2 and S2A, Fig. S6B |
+| When is a pair accumulator necessary? | Section 4.4, Theorems 16 and 18 | Sections S8.6 and S8.8, Tables S2B and S2C |
+| How do layer depth and direction affect accuracy? | Tables 2 and 3 | Tables S1A–S1C, S5, S5B and S5C |
+| How do complete systems compare? | Table 4 and Section 6.5 | Tables S3, S4 and S8B, Section S13 and Tables S12, S12B and S12C |
+| How do timing perturbations and skipping affect predictions? | Table 5(b), Fig. 9(d) and Section 6.7 | Tables S6-A, S6-B, S7, S10, S10B and S11 |
+
+- **SHD.** With a single streaming layer, directed pairs improve accuracy over the additive control by 14.08 percentage points when recordings have equal weight and 6.49 points when speakers have equal weight. A second first-order layer nearly closes the gap at higher state cost. In the segmented full system, the invariance guarantee covers the CFE state for a fixed marked stream. Moving a readout boundary can change the prediction.
+- **DVS128 Gesture.** On 264 official test clips, directed reads reduce same-arm opposite-direction errors relative to symmetric reads at 50, 100 and 200 ms. The 209 development clips are evaluated separately.
+- **Certified execution.** On five bounded-residual panels, the outward-rounded FP32 guard yields 1.78–2.32× single-core speedups with zero observed top-1 changes across 34,305 recordings. Each comparison uses the same model's full two-stage execution. For N-Cars, Fig. 9(d) reports the earlier idle-workstation run (2.38×, Table S6-A). The strict FP32 timing is 2.32× (Table S10). Table S10B reports a separate single-seed sweep.
 
 ## Quick start
 
@@ -36,6 +54,8 @@ assert torch.equal(whole, packet) and torch.equal(whole, layer(t[tie], c[tie], m
 ```
 
 ## Results and comparison protocols
+
+The table below describes the archived benchmark release used by the reproduction commands. The revised manuscript reports additional controlled experiments in separate tables. In particular, the archived Gesture scores below come from a different model than the four-arm comparison in Table 3(b).
 
 The benchmark table keeps first blind evaluations, frozen amendments on previously evaluated panels, and grouped holdouts separate. CFE and ADD designate ordered and matched additive constructions where training provenance supports that attribution.
 
@@ -67,6 +87,8 @@ Physical two-stage gating preserved predictions in the audited benchmark panels.
 The report command rebuilds the 14 benchmark rows and the included reproducible intervals from privacy-safe statistics. Full source-aligned predictions may be kept separately when redistribution terms restrict them.
 
 ## Citation
+
+The linked preprint predates the revised manuscript. Its original title and author list are retained here for citation.
 
 ```bibtex
 @article{wang2026learning,
