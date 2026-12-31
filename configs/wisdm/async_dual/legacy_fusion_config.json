@@ -1,0 +1,13 @@
+{
+  "panel": "async_dual",
+  "weights": {
+    "free": 0.8200000000000001,
+    "shrunk": 0.724,
+    "uniform": 0.5
+  },
+  "temperatures": [
+    0.23655326580793992,
+    0.2612233960291632
+  ],
+  "locked": "shrunk"
+}

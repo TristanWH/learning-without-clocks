@@ -1,0 +1,13 @@
+{
+  "panel": "watch",
+  "weights": {
+    "free": 0.78,
+    "shrunk": 0.696,
+    "uniform": 0.5
+  },
+  "temperatures": [
+    0.2287560976359249,
+    0.2268149895367103
+  ],
+  "locked": "uniform"
+}

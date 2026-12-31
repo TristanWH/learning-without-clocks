@@ -16,6 +16,8 @@ The revised manuscript studies the state needed to accumulate a recency-weighted
 
 ## Guide to the revised manuscript
 
+Theorem 18 and Proposition S2 give a uniqueness result for suffix-observable continuous realizations of the zero-tie-weight target. The canonical map on reachable states is a homeomorphism on every bounded-count horizon. On the full reachable set, the map is a homeomorphism exactly when it is proper. Section S8.8 distinguishes openness in the ambient manifold from relative openness in the reachable set and gives a smooth counterexample in three dimensions.
+
 | Question | Main text | Supplement |
 |---|---|---|
 | What makes ties and packet boundaries harmless? | Sections 3–4 and Table 5(a) | Table S0, Tables S2 and S2A, Fig. S6B |
@@ -28,10 +30,16 @@ The revised manuscript studies the state needed to accumulate a recency-weighted
 - **DVS128 Gesture.** On 264 official test clips, directed reads reduce same-arm opposite-direction errors relative to symmetric reads at 50, 100 and 200 ms. The 209 development clips are evaluated separately.
 - **Certified execution.** On five bounded-residual panels, the outward-rounded FP32 guard yields 1.78–2.32× single-core speedups with zero observed top-1 changes across 34,305 recordings. Each comparison uses the same model's full two-stage execution. For N-Cars, Fig. 9(d) reports the earlier idle-workstation run (2.38×, Table S6-A). The strict FP32 timing is 2.32× (Table S10). Table S10B reports a separate single-seed sweep.
 
+## Code and pretrained models
+
+See [the checkpoint guide and example](CHECKPOINTS.md) for model selection, file counts, inference inputs, and limitations. This offline distribution builds on the v1.0.1 source tree. Checkpoints are embedded under [checkpoints](checkpoints/INDEX.csv), with 114 weights for 8 datasets and evidence across 14. The [optional five-fold and additional weights](https://drive.google.com/drive/folders/1Km9Tgh5fFgt5K6V2mxFckBfjvlStB1iu) extend the bundle to 252 assets across 12 datasets. See [restoration instructions](CHECKPOINTS.md) for assembling the full ZIP. The [SHD four-arm recipe](benchmarks/audio_spiking/SHD_CONFIG_A.md) includes the complete classifier and the fit-only training entry point.
+
 ## Quick start
 
 ```bash
 python -m pip install -e ".[test]"
+python scripts/verify_checkpoints.py --checkpoint-root checkpoints
+python scripts/smoke_pretrained.py
 python -m pytest tests
 python -m theory_checks.run_all_theory_checks
 python scripts/recompute_public_tables.py
@@ -78,22 +86,16 @@ The benchmark table keeps first blind evaluations, frozen amendments on previous
 
 Physical two-stage gating preserved predictions in the audited benchmark panels. The synthetic harness verifies the certificate independently and reports mean, P50, P80 and P95 latency with alternating execution order.
 
-## Reproduce and mount
+## Reproduction scope
 
-1. Use `python -m benchmarks.audio_spiking.speech_commands_rates evidence` to inspect the six-rate record. The 14 entry points and source layouts are listed in [data preparation](benchmarks/DATA_PREPARATION.md).
-2. Download the desired weight ZIPs to a local directory and run `python scripts/verify_checkpoints.py --asset-dir downloads --checkpoint-root checkpoints`. Add `--dataset dvs_lip` to mount just that dataset. The checkpoint manifest lists the required ZIP parts and file hashes. BTS3 V2, BioTac Basic and NeuTouch currently have released evidence without separate checkpoint bundles.
-3. Use `score` for an independently locked prediction/label pair. Use `train` for the supplied reference Ridge head on prepared features. The reference trainer and portable CFE site illustrate the method. The released evidence preserves the original protocol, and the pretrained pipelines have architecture-specific preprocessing.
-
-The report command rebuilds the 14 benchmark rows and the included reproducible intervals from privacy-safe statistics. Full source-aligned predictions may be kept separately when redistribution terms restrict them.
+The [preparation guide](benchmarks/DATA_PREPARATION.md) lists the benchmark entry points. Use the evidence command for archived records, for example `python -m benchmarks.audio_spiking.speech_commands_rates evidence`. The benchmark CLI's generic training option fits a reference Ridge model on prepared features. The SHD Config A trainer is separate. Raw recordings, full training pipelines for every dataset, and original machines are outside this archive. The pretrained modules provide inference on appropriately prepared inputs. See the checkpoint guide for dependencies, statistical conventions, and external estimators.
 
 ## Citation
 
-The linked preprint predates the revised manuscript. Its original title and author list are retained here for citation.
-
 ```bibtex
 @article{wang2026learning,
-  title = {Learning Without Clocks: Partition-Invariant Neural Networks},
-  author = {Wang, Han and Bao, Jingyuan and Wu, Juntao and Zhou, Saiao and Nie, Yuman},
+  title = {Learning Without Clocks: Tie Invariance and the State Cost of Event Order},
+  author = {Wang, Han and Ma, Yiling and Bao, Jingyuan and Huang, Wanjia and Wu, Juntao and Zhou, Saiao and Nie, Yuman},
   journal = {arXiv preprint arXiv:2610.37823},
   year = {2026},
   doi = {10.48550/arXiv.2610.37823}

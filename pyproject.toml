@@ -4,8 +4,8 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "learning-without-clocks"
-version = "1.0.0"
-description = "Partition-invariant event networks and benchmark evidence"
+version = "1.0.1"
+description = "Clock-free event networks and pretrained model adapters"
 readme = "README.md"
 requires-python = ">=3.9"
 license = {file = "LICENSE"}
@@ -20,3 +20,5 @@ include = ["lwc*", "benchmarks*", "preregistration*"]
 [tool.setuptools.package-data]
 "lwc.csrc" = ["*.c", "*.h"]
 "preregistration" = ["manifests/*.json"]
+
+"lwc.pretrained.upstream" = ["LICENSE.txt", "ORIGIN.md"]

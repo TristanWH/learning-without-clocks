@@ -25,4 +25,6 @@ Call modules as `python -m benchmarks.<module> <mode>`.
 - `score` reads `predictions.npz` with string `ids` plus named `[N,C]` or `[N,S,C]` score arrays, and `labels.npz` with the same IDs, integer `labels`, and optional `group`. Place the matching release and prediction lock under the mounted checkpoint root for that dataset.
 - `train` fits a reference Ridge head with fit-only scaling from `fit_features.npz`; evaluate the result using `dev_features.npz`. Both contain `x` and integer `labels`. This baseline accepts prepared features and does not choose the archive's frozen folds, augmentation schedule, or source-specific preprocessing.
 
+For end-to-end training of the controlled SHD comparison, use the separate [Config A entry point](audio_spiking/SHD_CONFIG_A.md) with the verified training HDF5.
+
 For event streams use microseconds and preserve chronological order. For SC-v2, the six conditions are 8, 12, 16, 24 and 44.1 kHz and an 8-to-16 kHz resampling control. Report fixed-sample and rate-scaled framing separately. For multi-cohort clinical and grouped human studies, use the grouping and scoring unit recorded in the released protocol.

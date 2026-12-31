@@ -1,0 +1,40 @@
+{
+  "gate": {
+    "q": 0.33,
+    "threshold": 2.5239367485046387,
+    "T_wide": 1.25,
+    "T_exp": 2.0,
+    "weight": 0.75,
+    "fit_selection_pp": 0.8719218527212463,
+    "fit_folds_pp": [
+      1.0534684953289604,
+      1.1594779036639502,
+      0.4173843911488008,
+      0.8215729145961704,
+      0.9077055588683495
+    ]
+  },
+  "gate_sha256": "8b5ae4825764ae904697440e6c9ab69944f792a794177f217d3b48ab4e224f57",
+  "experts": [
+    {
+      "sha256": "482db1fa09cf5d9392d3faeb38a922a1bc4f8bc5907358c7861d9280f54a8d35",
+      "key": "SSC24_HARD_OOF_ADD_F0"
+    },
+    {
+      "sha256": "93248a0ffec228451fca28430573f1b598b0f3de337cf52d0fd1a0bf6da5915e",
+      "key": "SSC24_HARD_OOF_ADD_F1"
+    },
+    {
+      "sha256": "6517b9e8435b0fbfa3b80f34afa830649b6a444e5ff1749228f13deefc3c4535",
+      "key": "SSC24_HARD_OOF_ADD_F2"
+    },
+    {
+      "sha256": "26bfb2449b547dd6f897a8ce5036fe24ab678f7a825e294b5e632983c7865663",
+      "key": "SSC24_HARD_OOF_ADD_F3"
+    },
+    {
+      "sha256": "0f655596e399355a7cfb4f25e8d32e765389ce83e88ad70082e4c9885910c1e7",
+      "key": "SSC24_HARD_OOF_ADD_F4"
+    }
+  ]
+}

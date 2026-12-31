@@ -1,21 +1,25 @@
 cff-version: 1.2.0
 message: "Please cite the paper and the version of the code used."
-title: "Learning Without Clocks: Partition-Invariant Neural Networks"
+title: "Learning Without Clocks: Tie Invariance and the State Cost of Event Order"
 type: software
-version: 1.0.0
+version: 1.0.1
 license: MIT
 authors:
   - {family-names: Wang, given-names: Han}
+  - {family-names: Ma, given-names: Yiling}
   - {family-names: Bao, given-names: Jingyuan}
+  - {family-names: Huang, given-names: Wanjia}
   - {family-names: Wu, given-names: Juntao}
   - {family-names: Zhou, given-names: Saiao}
   - {family-names: Nie, given-names: Yuman}
 preferred-citation:
   type: article
-  title: "Learning Without Clocks: Partition-Invariant Neural Networks"
+  title: "Learning Without Clocks: Tie Invariance and the State Cost of Event Order"
   authors:
     - {family-names: Wang, given-names: Han}
+    - {family-names: Ma, given-names: Yiling}
     - {family-names: Bao, given-names: Jingyuan}
+    - {family-names: Huang, given-names: Wanjia}
     - {family-names: Wu, given-names: Juntao}
     - {family-names: Zhou, given-names: Saiao}
     - {family-names: Nie, given-names: Yuman}

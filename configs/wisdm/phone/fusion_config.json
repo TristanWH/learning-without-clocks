@@ -1,0 +1,12 @@
+{
+  "selected": {
+    "temp": 4.0,
+    "weight": 0.2,
+    "key": "WISDM24_CLOCKFREE_ROCKET_ADD_s24_FP64",
+    "rocket_scale": 0.20475756802824885,
+    "fit_f1": 0.3802137819775014,
+    "oof_sha": "14392f4d6880e76b7ec3bfd0d2f13f177068cd447356d89a35d5b243b061d2b4"
+  },
+  "mr_scale": 4.118199033659467,
+  "mr_train_regularizer": 1
+}
